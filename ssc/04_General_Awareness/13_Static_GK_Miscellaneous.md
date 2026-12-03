@@ -15,6 +15,8 @@
 8. [Major Tribes, Folk Paintings & GI Tags of India](#8-tribes-folk-paintings--gi-tags)
 9. [Defence, Paramilitary Forces & Joint Military Exercises](#9-defence-paramilitary--military-exercises)
 10. [Major Central Government Schemes (Flagship)](#10-major-central-government-schemes)
+11. [Five-Year Plans of India (1951–2017) — Quick Static GK Table](#11-five-year-plans-of-india-19512017--quick-static-gk-table)
+12. [Questions SSC Can Ask (High-Probability Static GK MCQs)](#12-questions-ssc-can-ask-high-probability-static-gk-mcqs)
 
 ---
 
@@ -313,7 +315,34 @@ India shares **15,106.7 km** land border with **7 countries** (Order from longes
 
 ---
 
-## 11. Questions SSC Can Ask (High-Probability Static GK MCQs)
+## 11. Five-Year Plans of India (1951–2017) — Quick Static GK Table
+
+> *(Full economic analysis is in `04_Economics_and_Banking.md` §4.)*
+> - **How many Five-Year Plans happened in India?** **12 Five-Year Plans** in total (from **1951 to 2017**), plus **3 temporary breaks**: **Plan Holiday I (1966–69)**, **Rolling Plan (1978–80)**, and **Annual Plans (1990–92)**.
+> - **Who was the Chairman?** The **Prime Minister of India** was always the *ex-officio* Chairman of the Planning Commission (1950–2014). Final approval came from the **National Development Council (NDC, 1952)**.
+> - **Replaced by:** **NITI Aayog** on **1 January 2015** (after the 12th Plan ended in 2017, Five-Year Plans were discontinued).
+
+| Plan | Period | Ex-Officio Chairman (PM) | Model / Key Theme & SSC Fact |
+| :--- | :---: | :--- | :--- |
+| **1st Plan** | 1951–1956 | Jawaharlal Nehru | **Harrod–Domar Model**; Agriculture & Irrigation (Bhakra-Nangal, Hirakud, Damodar Valley) |
+| **2nd Plan** | 1956–1961 | Jawaharlal Nehru | **P. C. Mahalanobis Model**; Heavy Industry (Bhilai, Rourkela, Durgapur steel plants) |
+| **3rd Plan** | 1961–1966 | Jawaharlal Nehru | **Gadgil Yojana**; Failed due to 1962 China war, 1965 Pak war & drought; Bokaro steel plant |
+| *Plan Holiday I* | *1966–1969* | *Indira Gandhi* | *3 Annual Plans; **Green Revolution** started (1966–67)* |
+| **4th Plan** | 1969–1974 | Indira Gandhi | Growth with Stability; **14 Banks Nationalized (1969)**, **Operation Flood**, *Smiling Buddha* |
+| **5th Plan** | 1974–1978 | Indira Gandhi | **D. P. Dhar Model**; ***"Garibi Hatao"*** (terminated 1 yr early in 1978 by Janata Govt) |
+| *Rolling Plan* | *1978–1980* | *Morarji Desai* | *Concept by Gunnar Myrdal; continuous annual revision* |
+| **6th Plan** | 1980–1985 | Indira Gandhi | Input-Output Model; **NABARD (1982)**, 6 more banks nationalized (1980) |
+| **7th Plan** | 1985–1990 | Rajiv Gandhi | *"Food, Work and Productivity"*; SEBI (1988), Jawahar Rozgar Yojana |
+| *Annual Plans II* | *1990–1992* | *Chandra Shekhar / PVN Rao* | *1991 BoP Crisis & **1991 LPG Reforms** (Manmohan Singh)* |
+| **8th Plan** | 1992–1997 | P. V. Narasimha Rao | **Rao–Manmohan Model**; Indicative planning, Human Resource Dev, WTO (1995) |
+| **9th Plan** | 1997–2002 | I. K. Gujral / A. B. Vajpayee | *"Growth with Social Justice and Equality"*; **emphasis on public sector declined sharply after 9th Plan** |
+| **10th Plan** | 2002–2007 | **Atal Bihari Vajpayee** *(launched 2002)* / Manmohan Singh | Target 8% (double Per Capita Income in 10 yrs); MGNREGA (2005), RTI (2005), FRBM (2003) |
+| **11th Plan** | 2007–2012 | Dr. Manmohan Singh | **C. Rangarajan**; *"Faster & More Inclusive Growth"* — Highest target (9%) & highest achieved (~8%) |
+| **12th Plan** | 2012–2017 | Dr. Manmohan Singh *(started)* / Narendra Modi | *"Faster, Sustainable & More Inclusive Growth"* (**Final Five-Year Plan**; NITI Aayog formed 2015) |
+
+---
+
+## 12. Questions SSC Can Ask (High-Probability Static GK MCQs)
 
 1. **Where is the headquarters of the International Court of Justice (ICJ) located?**
    A. Geneva | B. New York | C. The Hague | D. Vienna
@@ -390,6 +419,24 @@ India shares **15,106.7 km** land border with **7 countries** (Order from longes
 25. **Which Indian tribe is famously found in the Nilgiri Hills of Tamil Nadu?**
     A. Santhal | B. Toda | C. Jarawa | D. Lepcha
     - **Answer:** **B.** Toda (Jarawa = Andaman; Lepcha = Sikkim; Santhal = Jharkhand/WB/Odisha).
+26. **How many Five-Year Plans were implemented in India from 1951 to 2017?**
+    A. 10 | B. 11 | C. 12 | D. 13
+    - **Answer:** **C.** 12 Five-Year Plans (plus 3 breaks: 1966–69 Plan Holiday, 1978–80 Rolling Plan, 1990–92 Annual Plans).
+27. **Which Five-Year Plan was based on the Harrod–Domar Model, and which on the P. C. Mahalanobis Model?**
+    A. 1st (Mahalanobis), 2nd (Harrod–Domar) | B. 1st (Harrod–Domar), 2nd (Mahalanobis) | C. 2nd (Harrod–Domar), 3rd (Gadgil) | D. 3rd (Harrod–Domar), 4th (Mahalanobis)
+    - **Answer:** **B.** 1st Plan (1951–56) used Harrod–Domar (Agriculture); 2nd Plan (1956–61) used Mahalanobis (Heavy Industry).
+28. **The slogan 'Garibi Hatao' (Eradication of Poverty) and early termination in 1978 are associated with which Five-Year Plan?**
+    A. 4th Plan | B. 5th Plan | C. 6th Plan | D. 7th Plan
+    - **Answer:** **B.** 5th Five-Year Plan (1974–1978, D. P. Dhar Model).
+29. **After which Five-Year Plan in India did the emphasis on the public sector become less pronounced?**
+    A. First | B. Third | C. Fifth | D. Ninth
+    - **Answer:** **D.** Ninth Plan (1997–2002) — following post-1991 liberalization, private-sector investment dominated from the 10th Plan onward.
+30. **Who was the Chairman of the Planning Commission under the Tenth Five-Year Plan (launched 2002)?**
+    A. Atal Bihari Vajpayee | B. I. K. Gujral | C. H. D. Deve Gowda | D. P. V. Narasimha Rao
+    - **Answer:** **A.** Atal Bihari Vajpayee (the sitting Prime Minister served as *ex-officio* Chairman).
+31. **Which constitutional or non-constitutional body gave final approval to India's Five-Year Plans?**
+    A. Finance Commission | B. Reserve Bank of India | C. National Development Council (NDC) | D. Inter-State Council
+    - **Answer:** **C.** National Development Council (NDC, set up 6 August 1952).
 
 ---
 *📌 Pair this file with Chapters 08–12 and `14_Current_Affairs_2025_2026.md` for complete General Awareness coverage!*
