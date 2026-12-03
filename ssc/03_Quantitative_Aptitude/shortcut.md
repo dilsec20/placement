@@ -48,22 +48,36 @@ Divisible by 7,11,13 →  Any 6-digit repeated number (abcabc) is divisible by 1
 
 ### 1.2 Unit Digit Cyclicity
 
+Ignore all digits except the last digit of the base, then use its repeating cycle:
+
 ```text
-Last Digit 0, 1, 5, 6  →  Unit digit never changes (same digit)
-Last Digit 4           →  4^(odd) = 4   |  4^(even) = 6
-Last Digit 9           →  9^(odd) = 9   |  9^(even) = 1
-Last Digit 2, 3, 7, 8  →  Divide power n by 4 and take remainder r:
-                          • If r = 1, 2, 3 → use power r
-                          • If r = 0       → use power 4
+Last Digit   Repeating Cycle         Rule for Exponent n
+0, 1, 5, 6   Same digit always       No calculation needed
+4            4, 6        (cycle 2)   4^(odd) = 4  |  4^(even) = 6
+9            9, 1        (cycle 2)   9^(odd) = 9  |  9^(even) = 1
+2            2, 4, 8, 6  (cycle 4)   Divide n by 4 and take remainder r:
+3            3, 9, 7, 1  (cycle 4)     • r = 1 → 1st element
+7            7, 9, 3, 1  (cycle 4)     • r = 2 → 2nd element
+8            8, 4, 2, 6  (cycle 4)     • r = 3 → 3rd element
+                                       • r = 0 → LAST (4th) element! (NEVER 1st!)
 ```
 
-**Example:** Unit digit of 264¹⁰² + 264¹⁰³.
-- Step 1: 4^(even) ends in 6.
-- Step 2: 4^(odd) ends in 4.
-- Step 3: 6 + 4 = 10 → Unit digit = **0**
+**Example 1 (r = 0 Rule):** Unit digit of 7⁶⁸⁸.
+- Step 1: Cycle of 7 is 7, 9, 3, 1 (length = 4).
+- Step 2: 688 mod 4 = 0 → take the LAST element = **1**.
+
+**Example 2 (Adding/Subtracting Powers):** Unit digit of (847)⁵⁶ + (639)⁷³ and 2¹⁰⁰¹ + 3¹⁰⁰².
+- For (847)⁵⁶ + (639)⁷³:
+  - 7⁵⁶ → 56 mod 4 = 0 → last element = 1.
+  - 9⁷³ → odd power = 9.
+  - Add: 1 + 9 = 10 → Unit digit = **0**
+- For 2¹⁰⁰¹ + 3¹⁰⁰²:
+  - 2¹⁰⁰¹ → 1001 mod 4 = 1 → 2.
+  - 3¹⁰⁰² → 1002 mod 4 = 2 → 9.
+  - Add: 2 + 9 = 11 → Unit digit = **1**
 
 **Variations:**
-- Factorial powers (n!): for n ≥ 4, n! is always divisible by 4, so replace n! with power 4.
+- Factorial powers (n!): for n ≥ 4, n! is always divisible by 4, so use remainder r = 0 (take the 4th/last element).
 - Subtraction borrow: if 17¹⁹⁹⁹ − 13¹⁹⁹⁹ gives 3 − 7, borrow 10 → 13 − 7 = 6.
 
 ---
@@ -88,17 +102,36 @@ Trailing zeros in n!    = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ...
 
 ---
 
-### 1.4 Remainder Shortcuts
+### 1.4 Remainder Shortcuts & Remainder Cycle Method
 
 ```text
-(aⁿ + bⁿ) is divisible by (a + b)       → when n is ODD
-(aⁿ − bⁿ) is divisible by (a − b)       → for ALL n
-(aⁿ − bⁿ) is divisible by (a + b)       → when n is EVEN
-xⁿ ÷ (x − 1)                            → Remainder is always 1
-xⁿ ÷ (x + 1)                            → Remainder = 1 (n even), Remainder = x or −1 (n odd)
+Algebraic Divisibility:
+  (aⁿ + bⁿ) is divisible by (a + b)   → when n is ODD
+  (aⁿ − bⁿ) is divisible by (a − b)   → for ALL n
+  (aⁿ − bⁿ) is divisible by (a + b)   → when n is EVEN
+  xⁿ ÷ (x − 1)                        → Remainder is always 1
+  xⁿ ÷ (x + 1)                        → Remainder = 1 (n even), Remainder = x or −1 (n odd)
+
+Cycle Method for aⁿ ÷ d:
+  Step 1: Find remainders of a¹, a², a³, ... mod d until remainder = 1 (cycle repeats!).
+  Step 2: Divide exponent n by cycle_length → get remainder r.
+  Step 3: • If r = 1, 2, 3... → pick r-th element of cycle
+          • If r = 0          → pick the LAST element of cycle (NOT 1st!)
+
+  Golden Rule: Whenever aᵏ leaves remainder 1 mod d and n is divisible by k → Answer = 1!
+  Note: Remainder and Unit Digit are DIFFERENT! (e.g. 17 ÷ 9 has remainder 8, unit digit 7.)
 ```
 
-**Example:** Remainder when 67⁶⁷ + 67 is divided by 68.
+**Example 1 (r ≠ 0 vs r = 0 Rule):** Find remainders of 2¹⁰ ÷ 7 and 2⁹ ÷ 7.
+- Cycle of 2ⁿ mod 7: 2¹ → 2, 2² → 4, 2³ → 1 (Cycle = 2, 4, 1; length = 3).
+- For 2¹⁰ ÷ 7: 10 mod 3 = 1 → 1st element = **2**.
+- For 2⁹ ÷ 7: 9 mod 3 = 0 → take LAST element of cycle = **1**.
+
+**Example 2 (Big Modulus & Cycle 6):** Find remainders of 7⁶⁸⁸ ÷ 400 and 2¹¹⁰ ÷ 9.
+- For 7⁶⁸⁸ ÷ 400: 7¹=7, 7²=49, 7³=343, 7⁴=2401 → 1 (Cycle length = 4). Since 688 mod 4 = 0 → **1**.
+- For 2¹¹⁰ ÷ 9: Cycle = 2, 4, 8, 7, 5, 1 (length = 6). 110 mod 6 = 2 → 2nd element = **4**.
+
+**Example 3 (Negative Remainder):** Remainder when 67⁶⁷ + 67 is divided by 68.
 - Step 1: 67 leaves remainder −1 when divided by 68.
 - Step 2: (−1)⁶⁷ + (−1) = −1 − 1 = −2.
 - Step 3: Convert negative remainder: 68 − 2 = **66**
@@ -399,16 +432,22 @@ Heights & Distances:
 
 ## 12. Algebra & Data Interpretation
 
-### 12.1 Power Ladder for x ± 1/x = k
+### 12.1 Power Ladder for x ± 1/x = k (Positive & Negative k)
 
 ```text
 Given x + 1/x = k:                 Given x − 1/x = k:
   x² + 1/x² = k² − 2                 x² + 1/x² = k² + 2
+  x² − 1/x² = ±k√(k² − 4)            x² − 1/x² = k√(k² + 4)
   x³ + 1/x³ = k³ − 3k                x³ − 1/x³ = k³ + 3k
   x⁴ + 1/x⁴ = (k² − 2)² − 2          x⁴ + 1/x⁴ = (k² + 2)² − 2
-  x⁵ + 1/x⁵ = P₂ × P₃ − k            x⁵ − 1/x⁵ = (x² + 1/x²)(x³ − 1/x³) − k
+  x⁵ + 1/x⁵ = P₂ × P₃ − k            x⁵ − 1/x⁵ = (k² + 2)(k³ + 3k) − k = k⁵ + 5k³ + 5k
   x⁶ + 1/x⁶ = (k³ − 3k)² − 2         x⁶ + 1/x⁶ = (k³ + 3k)² + 2
   x − 1/x   = ±√(k² − 4)             x + 1/x   = ±√(k² + 4)
+
+5-Second Pattern Recognition:
+  • See x + 1/x = k → use MINUS adjustment (−2, −3k)
+  • See x − 1/x = k → use PLUS adjustment (+2, +3k)
+  • Negative k works with the EXACT same formulas — watch signs: (−)ᵒᵈᵈ = −, (−)ᵉᵛᵉⁿ = +
 
 Instant Special Cases:
   x + 1/x = 2   ⇒  x = 1             x + 1/x = −2   ⇒  x = −1
@@ -416,10 +455,18 @@ Instant Special Cases:
   x + 1/x = √3  ⇒  x⁶ = −1  (any two powers differing by 6 cancel to 0!)
 ```
 
-**Example:** If x + 1/x = 3, find x⁵ + 1/x⁵.
+**Example 1 (Positive k):** If x + 1/x = 3, find x⁵ + 1/x⁵.
 - Step 1: x² + 1/x² = 3² − 2 = 7
 - Step 2: x³ + 1/x³ = 3³ − 3(3) = 18
 - Step 3: x⁵ + 1/x⁵ = (7 × 18) − 3 = 126 − 3 = **123**
+
+**Example 2 (Negative k with Plus & Minus):**
+- If x + 1/x = −3, find x³ + 1/x³:
+  - (−3)³ − 3(−3) = −27 + 9 = **−18**
+- If x − 1/x = −2, find x³ − 1/x³:
+  - (−2)³ + 3(−2) = −8 − 6 = **−14**
+- If x − 1/x = −3, find x² + 1/x²:
+  - (−3)² + 2 = 9 + 2 = **11**
 
 ### 12.2 Three-Variable Identities & DI
 
