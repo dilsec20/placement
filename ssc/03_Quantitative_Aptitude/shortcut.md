@@ -19,6 +19,7 @@
 10. [Mensuration (2D & 3D)](#10-mensuration-2d--3d)
 11. [Trigonometry & Heights-Distances](#11-trigonometry--heights-distances)
 12. [Algebra & Data Interpretation](#12-algebra--data-interpretation)
+13. [Simplification, Speed Math & Presence-of-Mind Option Tricks](#13-simplification-speed-math--presence-of-mind-option-tricks)
 
 ---
 
@@ -433,4 +434,208 @@ Pie Chart Angles:   100% = 360°  |  1% = 3.6°  |  5% = 18°  |  25% = 90°
 ```
 
 ---
-*📌 Revise the formula boxes right before your 23 Dec exam — clean, fast, zero clutter!*
+
+## 13. Simplification, Speed Math & Presence-of-Mind Option Tricks
+
+> SSC CHSL asks **3–4 Simplification / Calculation questions** every shift. Before doing full calculation, **ALWAYS look at the 4 options first** — 70% of SSC simplification questions fall in 5 seconds using Unit Digit, Digital Sum, or Remainder!
+
+### 13.1 The 5-Second Option-First Elimination Ladder
+
+```text
+Step 1 → UNIT DIGIT CHECK       (Check last digit when all 4 options have different unit digits)
+Step 2 → DIGITAL SUM (MOD 9)    (Cast out 9s; works across +, −, ×, powers, and %, decimals)
+Step 3 → DIVISIBILITY / MOD 4   (Check factors 3, 4, 8, 9, 11 in numerator — answer MUST divide!)
+Step 4 → LAST 2 DIGITS          (For × 25, × 125, squares, or when options share same last digit)
+Step 5 → APPROXIMATION / RANGE  (Round numbers when options are > 5% apart)
+```
+
+---
+
+### 13.2 Digital Sum (Digit Root / Cast-Out-9s) Method
+
+Add the digits of a number repeatedly until a single digit (1 to 9) remains. Always treat **9 = 0** (cast out any digits summing to 9).
+
+```text
+Rules for Digital Sum (DS):
+  DS(A + B) = DS(A) + DS(B)         DS(A × B) = DS(A) × DS(B)
+  DS(A − B) = DS(A) − DS(B)         (if negative, add 9!)
+  DS(Aⁿ)    = (DS(A))ⁿ
+
+Decimal & % Note: Ignore decimal points and % signs completely while finding DS!
+
+Division Rule (Convert Denominator DS to 1):
+  Denominator DS = 2  → multiply numerator & denominator by 5  (2×5 = 10 → DS 1)
+  Denominator DS = 4  → multiply by 7                           (4×7 = 28 → DS 1)
+  Denominator DS = 5  → multiply by 2                           (5×2 = 10 → DS 1)
+  Denominator DS = 7  → multiply by 4                           (7×4 = 28 → DS 1)
+  Denominator DS = 8  → multiply by 8                           (8×8 = 64 → DS 1)
+  Denominator DS = 3, 6, 9 → CANNOT use directly; cancel factor 3 or 9 from both first!
+```
+
+**Example 1 (Unit Digit + Digital Sum Combo):** Evaluate: 432 × 56 + 789 × 24 − 119 × 18.
+Options: (A) 40,986  (B) 40,992  (C) 41,028  (D) 41,104
+- Step 1 (Unit Digit): (2 × 6) + (9 × 4) − (9 × 8) = 2 + 6 − 2 = **6**. Only option (A) ends in 6!
+- Step 2 (Double-Check with Digital Sum): DS(432) = 0, DS(789) = 6, DS(119) = 2, DS(18) = 0.
+- DS = (0 × 56) + (6 × 6) − (2 × 0) = 36 = **9 (or 0)**.
+- Check options: (A) 4+0+9+8+6 = 27 → DS **9** | (B) 4+0+9+9+2 → DS 6 | (C) → DS 6 | (D) → DS 1.
+- Answer: **(A) 40,986** *(in 6 seconds, zero full multiplication!)*
+
+**Example 2 (Percentage & Decimal DS):** Find 38% of 750 + 44% of 625.
+Options: (A) 560  (B) 550  (C) 575  (D) 545
+- Step 1 (Digital Sum, ignore %): DS(38) = 2, DS(750) = 3 → 2 × 3 = 6.
+- Step 2: DS(44) = 8, DS(625) = 4 → 8 × 4 = 32 → DS 5.
+- Step 3: Total DS = 6 + 5 = 11 → **2**.
+- Check options: (A) 5+6+0 = 11 → **2** | (B) 1 | (C) 8 | (D) 5.
+- Answer: **(A) 560**
+
+**Example 3 (Division DS):** Simplify: 2145 ÷ 13 = ?
+- Step 1: DS(2145) = 2+1+4+5 = 12 → **3**; DS(13) = **4**.
+- Step 2: Denominator is 4, so multiply both by **7**: (3 × 7) / (4 × 7) = 21 / 28 → DS **3** / 1 = **3**.
+- Actual check: 2145 ÷ 13 = 165 → DS = 1+6+5 = **3** ✓
+
+---
+
+### 13.3 Lightning-Fast Squares & Perfect Square Detection
+
+```text
+1. Numbers Ending in 5:     N5² = [ N × (N + 1) ] | 25
+   • 85²  = (8 × 9)  | 25 = 7225
+   • 115² = (11 × 12)| 25 = 13225
+
+2. Base 100 (76 to 125):    (100 ± d)² = (Number ± d) | d²   [keep 2 digits on right!]
+   • 97²  = (97 − 3)  | 03² = 9409
+   • 88²  = (88 − 12) | 144 = 76 | 144 → carry 1 → 7744
+   • 107² = (107 + 7) | 07² = 11449
+
+3. Base 50 (26 to 75):      (50 ± d)² = (25 ± d) | d²        [keep 2 digits on right!]
+   • 46²  = (25 − 4)  | 4²  = 2116
+   • 57²  = (25 + 7)  | 7²  = 3249
+   • 62²  = (25 + 12) | 144 = 37 | 144 → carry 1 → 3844
+
+4. Any 2-Digit Number AB²:  A² | 2AB | B²   (add carries right-to-left)
+   • 74² = 49 | 56 | 16 → 49 | 57 | 6 → 5476
+```
+
+**Perfect Square Identification (4 Instant Rejection Checks!):**
+When SSC asks *"Which of the following is/is NOT a perfect square?"*:
+
+```text
+Check 1 (Unit Digit):      NEVER ends in 2, 3, 7, or 8.
+Check 2 (Digital Sum):     Digital Sum MUST be 1, 4, 7, or 9 ONLY!
+                           (If DS = 2, 3, 5, 6, 8 → NEVER a perfect square!)
+Check 3 (Mod 4 Remainder): Dividing by 4 gives remainder 0 or 1 ONLY (never 2 or 3!).
+Check 4 (Last 2 Digits):   • Must match a square from 01² to 24² (memorize: ends in 5 → tens is 2;
+                             ends in 6 → tens is ODD; ends in 1, 4, 9 → tens is EVEN!)
+                           • Trailing zeros must ALWAYS be in an EVEN count (00, 0000).
+```
+
+**Example:** Which of these is a perfect square? (A) 7562  (B) 4539  (C) 5329  (D) 3846
+- (A) ends in 2 → OUT (Check 1).
+- (B) DS = 4+5+3+9 = 21 → 3 → OUT (Check 2 — not in 1, 4, 7, 9; also ends in 39, odd tens with 9!).
+- (D) ends in 6 with EVEN tens digit 4 → OUT (Check 4 — squares ending in 6 always have ODD tens digit like 16, 36, 56, 76, 96!).
+- (C) 5329: DS = 5+3+2+9 = 19 → **1**; 29 is even tens with 9; 29 ÷ 4 leaves 1 → **5329 (= 73²)** ✓
+
+---
+
+### 13.4 2-Second Cube Root & Fast Multiplication Hacks
+
+```text
+Cube Root Last-Digit Pairs:
+  Same: 0→0, 1→1, 4→4, 5→5, 6→6, 9→9  |  Swaps: 2↔8, 3↔7
+
+Multiply Shortcuts:
+  × 5    →  ÷ 2 and add one 0          (48 × 5 = 240)
+  × 25   →  ÷ 4 and add two 0s         (84 × 25 = 2100)
+  × 125  →  ÷ 8 and add three 0s       (64 × 125 = 8000)
+  × 99   →  (Number × 100) − Number    (47 × 99 = 4700 − 47 = 4653)
+  × 11   →  Copy ends, add neighbours  (453 × 11 = 4 | 4+5 | 5+3 | 3 = 4983)
+
+Same Tens & Units Sum = 10 (like 73 × 77):
+  [T × (T + 1)] | [U₁ × U₂]  →  73 × 77 = (7 × 8) | (3 × 7) = 5621
+
+Base-100 Multiplication (96 × 93):
+  96 (−4) × 93 (−7)  →  (96 − 7) | (4 × 7) = 8928
+```
+
+**Example (Cube Root):** Find ∛175616.
+- Step 1: Ends in 6 → last digit is **6**.
+- Step 2: Cross out last 3 digits (`616`), left with `175`.
+- Step 3: Largest cube ≤ 175 is 5³ = 125 (6³ = 216 > 175) → tens digit = **5**.
+- Answer: **56**
+
+---
+
+### 13.5 Presence-of-Mind Algebra, Powers & Remainder Tricks
+
+Use smart shortcuts before expanding big powers like `x¹⁵ + 1/x¹⁵`, `x⁴⁰ + 1/x⁴⁰`, or huge exponents:
+
+```text
+1. Check x = 1 or x = −1 FIRST:
+   If x + 1/x = 2  ⇒ put x = 1 directly!
+     Then x⁵ + 1/x⁵ = 1 + 1 = 2,   x¹⁵ + 1/x¹⁵ = 2,   x⁴⁰ − 1/x⁴⁰ = 0!
+   If x + 1/x = −2 ⇒ put x = −1 directly!
+     Even power = +1, Odd power = −1  (so x¹⁵ + 1/x¹⁵ = −2, x⁴⁰ + 1/x⁴⁰ = +2).
+
+2. Power Cycle for x + 1/x = √3 (x⁶ = −1) or 1 (x³ = −1):
+   • For x⁴⁰ + 1/x⁴⁰ when x + 1/x = 1 (x³ = −1):
+     Divide power 40 by 3 → 40 = 3×13 + 1 → x⁴⁰ = (x³)¹³ × x = (−1) × x = −x
+     So x⁴⁰ + 1/x⁴⁰ = −(x + 1/x) = −1!
+   • For x¹⁵ + 1/x¹⁵ when x + 1/x = √3 (x⁶ = −1):
+     15 = 6×2 + 3 → x¹⁵ = (x⁶)² × x³ = x³ → answer = x³ + 1/x³ = 0!
+
+3. Parity, Unit Digit & Remainder Trick on Integer Expressions:
+   If x + 1/x = k is an integer (k ≥ 3):
+   • Every xⁿ + 1/xⁿ has the SAME parity as k (if k is even → all powers even; k odd → check mod).
+   • Unit digit of xⁿ + 1/xⁿ follows a short cycle from P₁ = k, P₂ = k² − 2, P₃ = P₂·k − k!
+   • Remainder mod 4 or mod 9: compute only the last digit / mod-9 residue of Pₙ = k·Pₙ₋₁ − Pₙ₋₂!
+```
+
+**Example 1 (Big Power via Remainder/Mod):** If x + 1/x = 5, find x⁵ + 1/x⁵.
+Options: (A) 2525  (B) 2520  (C) 2515  (D) 2425
+- Presence-of-Mind Check: P₁ = 5, P₂ = 23, P₃ = 110. Notice P₅ = P₂·P₃ − P₁ = (23 × 110) − 5.
+- Unit digit: (3 × 0) − 5 → ends in **5** (eliminates B).
+- Mod 4 check: k = 5 ≡ 1 (mod 4), so:
+  - P₁ ≡ 1 (mod 4)
+  - P₂ ≡ 1² − 2 ≡ 3 (mod 4)
+  - P₃ ≡ (1 × 3) − 1 ≡ 2 (mod 4)
+  - P₅ ≡ (P₂ × P₃) − P₁ ≡ (3 × 2) − 1 = 5 ≡ **1 (mod 4)**!
+- Check last 2 digits mod 4: (A) 25 → remainder **1** ✓ | (C) 15 → remainder 3 ✗.
+- Size check between (A) 2525 and (D) 2425: 23 × 110 = 2530, minus 5 = **2,525** ✓.
+
+**Example 2 (Pure Remainder Presence of Mind):** What is the remainder when (17²⁵ + 19²⁵) is divided by 18?
+- Step 1: 17 ≡ −1 (mod 18) and 19 ≡ +1 (mod 18).
+- Step 2: (−1)²⁵ + (+1)²⁵ = −1 + 1 = **0**! (Solved in 3 seconds!)
+
+**Example 3 (Quick Factor/Divisibility Option Trap):** Find the value of 19 × 27 × 11 + 88 × 9.
+Options: (A) 6435  (B) 6428  (C) 6395  (D) 6412
+- Presence of Mind: Both terms contain **11** (11 and 88 = 8×11) AND both terms contain **9** (27 = 3×9 and 9)!
+- So the exact answer MUST be divisible by **9 × 11 = 99**!
+- Check options for divisibility by 9 (digit sum) first:
+  - (A) 6+4+3+5 = **18** (divisible by 9!) and alternating sum (6+3) − (4+5) = **0** (divisible by 11!).
+  - (B) DS 20 ✗, (C) DS 23 ✗, (D) DS 13 ✗.
+- Answer: **(A) 6,435** *(zero multiplication done!)*
+
+---
+
+### 13.6 Continued Fractions & Infinite Nested Radicals
+
+```text
+1. Infinite Nested Square Roots:
+   √[ a + √(a + √(a + ...)) ]   [where a = n(n + 1)]  =  n + 1   (larger factor)
+   √[ a − √(a − √(a − ...)) ]   [where a = n(n + 1)]  =  n       (smaller factor)
+   General formula for any a:     [ √(4a + 1) ± 1 ] / 2   (+ for '+', − for '−')
+   Product infinite root:         √[ a · √(a · √(a ...)) ] = a
+
+2. Finite Nested Root (k times):  √[ a√(a√(a...)) ] = a ^ ( (2ᵏ − 1) / 2ᵏ )
+
+3. Ladder (Continued) Fraction:
+   1 / [ a + 1 / (b + 1/c) ] → work bottom-up using the row method!
+```
+
+**Example (Infinite Radical):** Find √[ 42 + √(42 + √(42 + ...)) ] ÷ √[ 20 − √(20 − √(20 − ...)) ].
+- Step 1: Factor 42 = 6 × 7 → '+' sign picks larger factor = **7**.
+- Step 2: Factor 20 = 4 × 5 → '−' sign picks smaller factor = **4**.
+- Answer: **7 / 4 = 1.75**
+
+---
+*📌 Revise the formula boxes right before your 23 Dec exam — check Unit Digit, Digital Sum, and Mod 4/9/11 on the options FIRST before doing full calculation!*
