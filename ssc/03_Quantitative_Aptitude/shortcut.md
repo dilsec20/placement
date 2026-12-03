@@ -105,36 +105,48 @@ Trailing zeros in n!    = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ...
 ### 1.4 Remainder Shortcuts & Remainder Cycle Method
 
 ```text
-Algebraic Divisibility:
-  (aⁿ + bⁿ) is divisible by (a + b)   → when n is ODD
-  (aⁿ − bⁿ) is divisible by (a − b)   → for ALL n
-  (aⁿ − bⁿ) is divisible by (a + b)   → when n is EVEN
-  xⁿ ÷ (x − 1)                        → Remainder is always 1
-  xⁿ ÷ (x + 1)                        → Remainder = 1 (n even), Remainder = x or −1 (n odd)
+1. Algebraic Divisibility:
+   (aⁿ + bⁿ) is divisible by (a + b)   → when n is ODD
+   (aⁿ − bⁿ) is divisible by (a − b)   → for ALL n
+   (aⁿ − bⁿ) is divisible by (a + b)   → when n is EVEN
+   xⁿ ÷ (x − 1)                        → Remainder is always 1
+   xⁿ ÷ (x + 1)                        → Remainder = 1 (n even), Remainder = x or −1 (n odd)
 
-Cycle Method for aⁿ ÷ d:
-  Step 1: Find remainders of a¹, a², a³, ... mod d until remainder = 1 (cycle repeats!).
-  Step 2: Divide exponent n by cycle_length → get remainder r.
-  Step 3: • If r = 1, 2, 3... → pick r-th element of cycle
-          • If r = 0          → pick the LAST element of cycle (NOT 1st!)
+2. General Cycle Method (aⁿ ÷ d):
+   Step 1: Reduce base a mod d using nearest multiple (Number − Nearest multiple of d).
+   Step 2: Find powers until remainder = 1 (cycle k) or −1 (cycle 2k) or repeats!
+   Step 3: Divide exponent n by cycle_length → remainder r:
+           • r = 1, 2, 3... → pick r-th element | r = 0 → pick LAST element (= 1)
+   Rule: NEVER permanently replace d (e.g. 47 mod 7 uses 7×7=49 only to get a = −2; keep d = 7!).
 
-  Golden Rule: Whenever aᵏ leaves remainder 1 mod d and n is divisible by k → Answer = 1!
-  Note: Remainder and Unit Digit are DIFFERENT! (e.g. 17 ÷ 9 has remainder 8, unit digit 7.)
+3. Special Negative-Remainder Cycles (when aᵏ ≡ −1 mod d):
+   • Cycle 4 (a² ≡ −1, e.g. d = a² + 1):  r = 1: a | r = 2: d−1 | r = 3: d−a | r = 0: 1
+   • Cycle 6 (a³ ≡ −1, e.g. d = a³ + 1):  1: a,  2: a²,  3: d−1,  4: d−a,  5: d−a²,  0: 1
+   • Cycle 8 (a⁴ ≡ −1, e.g. d = a⁴ + 1):  1: a,  2: a²,  3: a³,  4: d−1,  5: d−a,  6: d−a²,  7: d−a³,  0: 1
+   *(Reduce a, a², a³ mod d whenever bigger than d!)*
+
+4. Common Factor Cancellation, Zero Rule & Fermat:
+   • Common factor k:    (k × a) mod (k × d) = k × (a mod d)  [ALWAYS multiply back by k!]
+   • Direct zero:        If d divides aᵏ, ALL higher powers n ≥ k give remainder 0!
+   • Fermat's Theorem:   If p is prime and p ∤ a, then a^(p−1) mod p = 1.
+   • Remainder vs Unit:  Remainder mod 9 ≠ Unit Digit! (e.g. 17 ÷ 9 → rem 8, unit 7).
 ```
 
-**Example 1 (r ≠ 0 vs r = 0 Rule):** Find remainders of 2¹⁰ ÷ 7 and 2⁹ ÷ 7.
-- Cycle of 2ⁿ mod 7: 2¹ → 2, 2² → 4, 2³ → 1 (Cycle = 2, 4, 1; length = 3).
-- For 2¹⁰ ÷ 7: 10 mod 3 = 1 → 1st element = **2**.
-- For 2⁹ ÷ 7: 9 mod 3 = 0 → take LAST element of cycle = **1**.
+**Example 1 (r = 0 Rule & Big Modulus):**
+- 2¹⁰ ÷ 7 (cycle 2, 4, 1; length 3): 10 mod 3 = 1 → **2** ; 2⁹ ÷ 7: 9 mod 3 = 0 → **1** (LAST element!).
+- 7⁶⁸⁸ ÷ 400: 7²=49, 7⁴=2401 ≡ 1 (mod 400). Since 688 mod 4 = 0 → **1**.
+- 2¹¹⁰ ÷ 9: Cycle of 2 mod 9 = (2, 4, 8, 7, 5, 1), length 6. 110 mod 6 = 2 → **4**.
 
-**Example 2 (Big Modulus & Cycle 6):** Find remainders of 7⁶⁸⁸ ÷ 400 and 2¹¹⁰ ÷ 9.
-- For 7⁶⁸⁸ ÷ 400: 7¹=7, 7²=49, 7³=343, 7⁴=2401 → 1 (Cycle length = 4). Since 688 mod 4 = 0 → **1**.
-- For 2¹¹⁰ ÷ 9: Cycle = 2, 4, 8, 7, 5, 1 (length = 6). 110 mod 6 = 2 → 2nd element = **4**.
+**Example 2 (−1 Cycle Shortcuts — Solve in 3 Seconds!):**
+- 15⁹⁸⁷⁶⁵⁴³ ÷ 226: Here 15² + 1 = 226 (Cycle 4). 43 mod 4 = 3 → d − a = 226 − 15 = **211**.
+- 8²⁰²⁷ ÷ 19: 8³ = 512 = 19×27 − 1 ≡ −1 (mod 19) → Cycle 6. 2027 mod 6 = 5 → d − (a² mod d) = 19 − (64 mod 19) = 19 − 7 = **12**.
+- 4²⁰³¹ ÷ 257: 4⁴ = 256 ≡ −1 (mod 257) → Cycle 8. 2031 mod 8 = 7 → 257 − 4³ = 257 − 64 = **193**.
+- 59²⁰³¹ ÷ 17: Reduce base: 59 − 51 = 8. Now 8² = 64 → −4; 8⁴ = 16 ≡ −1 (Cycle 8). r = 7 → 17 − (8³ mod 17) = 17 − (−32 mod 17) = 32 mod 17 = **15**.
 
-**Example 3 (Negative Remainder):** Remainder when 67⁶⁷ + 67 is divided by 68.
-- Step 1: 67 leaves remainder −1 when divided by 68.
-- Step 2: (−1)⁶⁷ + (−1) = −1 − 1 = −2.
-- Step 3: Convert negative remainder: 68 − 2 = **66**
+**Example 3 (Common Factor Cancellation & Zero Rule):**
+- 2⁸² ÷ 96: Note 96 = 32 × 3 = 2⁵ × 3. Cancel 2⁵: 32 × (2⁷⁷ mod 3) = 32 × ((−1)⁷⁷ mod 3) = 32 × 2 = **64**.
+- 2¹⁰⁵ ÷ 48: 48 = 16 × 3 = 2⁴ × 3. Cancel 16: 16 × (2¹⁰¹ mod 3) = 16 × 2 = **32**.
+- 6²⁰²⁷ ÷ 72: 6³ = 216 = 72 × 3 → remainder **0** immediately!
 
 ---
 
@@ -489,56 +501,67 @@ Pie Chart Angles:   100% = 360°  |  1% = 3.6°  |  5% = 18°  |  25% = 90°
 ### 13.1 The 5-Second Option-First Elimination Ladder
 
 ```text
-Step 1 → UNIT DIGIT CHECK       (Check last digit when all 4 options have different unit digits)
-Step 2 → DIGITAL SUM (MOD 9)    (Cast out 9s; works across +, −, ×, powers, and %, decimals)
-Step 3 → DIVISIBILITY / MOD 4   (Check factors 3, 4, 8, 9, 11 in numerator — answer MUST divide!)
-Step 4 → LAST 2 DIGITS          (For × 25, × 125, squares, or when options share same last digit)
-Step 5 → APPROXIMATION / RANGE  (Round numbers when options are > 5% apart)
+Priority  Options Pattern                        Best Method
+1         Different Unit Digits                  Unit Digit (mod 10)
+2         Same Unit Digits                       Digital Sum (mod 9)
+3         Same Unit Digit & Digital Sum          Last 2 Digits (mod 100) / Divisibility (3, 4, 8, 9, 11)
+4         Large Powers                           Cycle Method (Unit Digit / DS / Remainder)
+5         Options > 5% Apart                     Approximation / Range Check
 ```
 
 ---
 
 ### 13.2 Digital Sum (Digit Root / Cast-Out-9s) Method
 
-Add the digits of a number repeatedly until a single digit (1 to 9) remains. Always treat **9 = 0** (cast out any digits summing to 9).
+Add digits repeatedly until 0–9 remains (10ⁿ mod 9 = 1). **Cancel 9 or any digits summing to 9** (treat 9 = 0). Keep original BODMAS operations — reduce each number FIRST, NEVER combine bases before powers!
 
 ```text
-Rules for Digital Sum (DS):
-  DS(A + B) = DS(A) + DS(B)         DS(A × B) = DS(A) × DS(B)
-  DS(A − B) = DS(A) − DS(B)         (if negative, add 9!)
-  DS(Aⁿ)    = (DS(A))ⁿ
+1. Rules for Digital Sum (DS):
+   DS(A + B) = DS(A) + DS(B)         DS(A × B) = DS(A) × DS(B)
+   DS(A − B) = DS(A) − DS(B)         (if negative, add 9!)
+   DS(Aⁿ)    = (DS(A))ⁿ              (ignore decimal points & % signs completely!)
 
-Decimal & % Note: Ignore decimal points and % signs completely while finding DS!
+2. Negative DS Trick (Makes Big Powers Effortless!):
+   5 ↔ −4  |  6 ↔ −3  |  7 ↔ −2  |  8 ↔ −1  |  9 ↔ 0
+   Example: 8¹⁰⁰¹ → (−1)¹⁰⁰¹ = −1 → 8  |  34 → DS 7 → replace with −2!
 
-Division Rule (Convert Denominator DS to 1):
-  Denominator DS = 2  → multiply numerator & denominator by 5  (2×5 = 10 → DS 1)
-  Denominator DS = 4  → multiply by 7                           (4×7 = 28 → DS 1)
-  Denominator DS = 5  → multiply by 2                           (5×2 = 10 → DS 1)
-  Denominator DS = 7  → multiply by 4                           (7×4 = 28 → DS 1)
-  Denominator DS = 8  → multiply by 8                           (8×8 = 64 → DS 1)
-  Denominator DS = 3, 6, 9 → CANNOT use directly; cancel factor 3 or 9 from both first!
+3. Digital Sum Power Cycles (Modulo 9, max cycle length = 6):
+   Base 0, 1, 9 → 0, 1, 0 (unchanged)   |  Base 3, 6 → ANY power ≥ 2 gives 0!
+   Base 8       → 8, 1 (odd: 8, even: 1)
+   Base 4       → 4, 7, 1 (cycle 3)     |  Base 7 → 7, 4, 1 (cycle 3 — swaps first 2!)
+   Base 2       → 2, 4, 8, 7, 5, 1 (6)  |  Base 5 → 5, 7, 8, 4, 2, 1 (6 — reverse before 1!)
+   Shortcut: For ANY base not divisible by 3, a⁶ mod 9 = 1!
+
+4. Division Rule (Convert Denominator DS to 1):
+   Denom DS = 2 → × 5  |  DS = 4 → × 7  |  DS = 5 → × 2  |  DS = 7 → × 4  |  DS = 8 → × 8
+   Denom DS = 3, 6, 9 → CANNOT divide directly; cancel factor 3 or 9 from both first!
 ```
 
-**Example 1 (Unit Digit + Digital Sum Combo):** Evaluate: 432 × 56 + 789 × 24 − 119 × 18.
-Options: (A) 40,986  (B) 40,992  (C) 41,028  (D) 41,104
-- Step 1 (Unit Digit): (2 × 6) + (9 × 4) − (9 × 8) = 2 + 6 − 2 = **6**. Only option (A) ends in 6!
-- Step 2 (Double-Check with Digital Sum): DS(432) = 0, DS(789) = 6, DS(119) = 2, DS(18) = 0.
-- DS = (0 × 56) + (6 × 6) − (2 × 0) = 36 = **9 (or 0)**.
-- Check options: (A) 4+0+9+8+6 = 27 → DS **9** | (B) 4+0+9+9+2 → DS 6 | (C) → DS 6 | (D) → DS 1.
-- Answer: **(A) 40,986** *(in 6 seconds, zero full multiplication!)*
+**Example 1 (Unit Digit + DS + Cancel-9s):** Evaluate: a + b = 20, ab = 84 ⇒ find a⁴ + b⁴.
+Options: (A) 39012  (B) 39112  (C) 39332  (D) 39712
+- Method A (Mental a = 14, b = 6): Reduce bases: 14 → 5, 6 → 6.
+  - Repeated squaring: 5² = 25 → 7; 5⁴ = 7² = 49 → **4**. And 6² = 36 → **0**.
+  - Total DS = 4 + 0 = **4**.
+- Method B (Identity without finding a, b): a + b → 2, ab → 3.
+  - a² + b² → 2² − 2(3) = −2 → 7 (or keep −2!).
+  - a⁴ + b⁴ → (−2)² − 2(3)² = 4 − 18 = −14 → −14 + 18 = **4**.
+- Check options (cancel 9s + pairs): (D) 39712 → drop 9 and (7+2) → 3 + 1 = **4**! Answer: **(D) 39,712**.
 
-**Example 2 (Percentage & Decimal DS):** Find 38% of 750 + 44% of 625.
-Options: (A) 560  (B) 550  (C) 575  (D) 545
-- Step 1 (Digital Sum, ignore %): DS(38) = 2, DS(750) = 3 → 2 × 3 = 6.
-- Step 2: DS(44) = 8, DS(625) = 4 → 8 × 4 = 32 → DS 5.
-- Step 3: Total DS = 6 + 5 = 11 → **2**.
-- Check options: (A) 5+6+0 = 11 → **2** | (B) 1 | (C) 8 | (D) 5.
-- Answer: **(A) 560**
+**Example 2 (High Powers with DS Cycles):** Find DS of 347²⁴ + 253¹² and 32²⁰²⁷ + 25²⁰²⁶ + 17²⁰²⁵.
+- For 347²⁴ + 253¹²: Bases → 5²⁴ + 1¹². Since 3 ∤ 5 and 6 ∣ 24 ⇒ 5²⁴ → 1. Answer: 1 + 1 = **2**.
+- For 32²⁰²⁷ + 25²⁰²⁶ + 17²⁰²⁵: Bases → 5²⁰²⁷ + 7²⁰²⁶ + 8²⁰²⁵.
+  - 5⁵ (2027 mod 6 = 5) → 2 | 7¹ (2026 mod 3 = 1) → 7 | 8¹ (odd) → 8.
+  - 2 + 7 + 8 = 17 → **8**.
 
-**Example 3 (Division DS):** Simplify: 2145 ÷ 13 = ?
-- Step 1: DS(2145) = 2+1+4+5 = 12 → **3**; DS(13) = **4**.
-- Step 2: Denominator is 4, so multiply both by **7**: (3 × 7) / (4 × 7) = 21 / 28 → DS **3** / 1 = **3**.
-- Actual check: 2145 ÷ 13 = 165 → DS = 1+6+5 = **3** ✓
+**Example 3 (Three-Variable Cube Identity via Unit Digit & DS):** If a + b + c = 14, ab + bc + ca = 47, abc = 15, find a³ + b³ + c³.
+Options: (A) 851  (B) 859  (C) 802  (D) 815
+- Step 1 (Unit Digit FIRST!): a³+b³+c³ = (a+b+c)³ − 3(a+b+c)(ab+bc+ca) + 3abc.
+- Take only last digits: 4³ − 3(4)(7) + 3(5) → 4 − 4 + 5 = **5**!
+- Only (D) ends in 5 → **(D) 815** (and when two terms share same last digit like 7³ − 3(7)(14) + 3(8) → 3 − 4 + 4, cancel −4 + 4 = **3**!).
+
+**Example 4 (Percentage, Decimal & Division DS):**
+- 38% of 750 + 44% of 625: (2 × 3) + (8 × 4) = 6 + 32 = 38 → 11 → **2** (matches **560**).
+- 2145 ÷ 13: DS(2145) = 3, DS(13) = 4 → multiply both by 7 → 21/28 = **3**/1 = **3** (matches **165**).
 
 ---
 
@@ -612,59 +635,87 @@ Base-100 Multiplication (96 × 93):
 
 ---
 
-### 13.5 Presence-of-Mind Algebra, Powers & Remainder Tricks
+### 13.5 Presence-of-Mind Algebra, Higher Powers (`Sₙ = xⁿ + 1/xⁿ`) & Option Tricks
 
-Use smart shortcuts before expanding big powers like `x¹⁵ + 1/x¹⁵`, `x⁴⁰ + 1/x⁴⁰`, or huge exponents:
+Let `S₁ = x + 1/x = A` and `Sₙ = xⁿ + 1/xⁿ`. You can solve big powers like `x⁵`, `x⁶`, `x¹⁵`, `x⁴⁰`, `x⁶²⁵`, `x¹⁰²⁴`, `x²⁷⁰⁰` in seconds without expanding!
 
 ```text
-1. Check x = 1 or x = −1 FIRST:
-   If x + 1/x = 2  ⇒ put x = 1 directly!
-     Then x⁵ + 1/x⁵ = 1 + 1 = 2,   x¹⁵ + 1/x¹⁵ = 2,   x⁴⁰ − 1/x⁴⁰ = 0!
-   If x + 1/x = −2 ⇒ put x = −1 directly!
-     Even power = +1, Odd power = −1  (so x¹⁵ + 1/x¹⁵ = −2, x⁴⁰ + 1/x⁴⁰ = +2).
+1. Check x = 1, x = −1, or Special Cycles FIRST:
+   x + 1/x = 2   ⇒ x = 1      → Sₙ = 2 for all n (and xⁿ − 1/xⁿ = 0)
+   x + 1/x = −2  ⇒ x = −1     → Sₙ = +2 (even n), −2 (odd n)
+   x + 1/x = 1   ⇒ x³ = −1    → x⁴⁰ + 1/x⁴⁰ = −x − 1/x = −1
+   x + 1/x = √3  ⇒ x⁶ = −1    → x¹⁵ + 1/x¹⁵ = x³ + 1/x³ = 0
 
-2. Power Cycle for x + 1/x = √3 (x⁶ = −1) or 1 (x³ = −1):
-   • For x⁴⁰ + 1/x⁴⁰ when x + 1/x = 1 (x³ = −1):
-     Divide power 40 by 3 → 40 = 3×13 + 1 → x⁴⁰ = (x³)¹³ × x = (−1) × x = −x
-     So x⁴⁰ + 1/x⁴⁰ = −(x + 1/x) = −1!
-   • For x¹⁵ + 1/x¹⁵ when x + 1/x = √3 (x⁶ = −1):
-     15 = 6×2 + 3 → x¹⁵ = (x⁶)² × x³ = x³ → answer = x³ + 1/x³ = 0!
+2. 5th-Power Golden Rules (B = x⁵ + 1/x⁵):
+   • P1 (Same Unit Digit):  B mod 10 = A mod 10  (also true for S₅, S₂₅, S₁₂₅, S₆₂₅...!)
+   • P2 (Divisibility):     B is divisible by A  (true for ALL positive odd powers S₃, S₅, S₇, S₁₅...)
+   • P3 (Mod 4 / Mod 120):  B mod 4 = A mod 4    (in fact B mod 120 = A mod 120!)
+   Caution: P1 does NOT hold for every odd power (check S₁₅ via S₅ → S₃ of S₅!).
 
-3. Parity, Unit Digit & Remainder Trick on Integer Expressions:
-   If x + 1/x = k is an integer (k ≥ 3):
-   • Every xⁿ + 1/xⁿ has the SAME parity as k (if k is even → all powers even; k odd → check mod).
-   • Unit digit of xⁿ + 1/xⁿ follows a short cycle from P₁ = k, P₂ = k² − 2, P₃ = P₂·k − k!
-   • Remainder mod 4 or mod 9: compute only the last digit / mod-9 residue of Pₙ = k·Pₙ₋₁ − Pₙ₋₂!
+3. Universal Power-Scaling & Recurrence Shortcuts:
+   • Doubling (×2):   S₂ₙ = Sₙ² − 2         (powers 2, 4, 8, 16, 32, 64, 1024...)
+   • Tripling (×3):   S₃ₙ = Sₙ³ − 3Sₙ       (powers 3, 6, 9, 15, 27, 729...)
+   • Step Recurrence: Sₙ = A·Sₙ₋₁ − Sₙ₋₂    (S₀ = 2, S₁ = A — run ONLY on unit digits or mod 9!)
+
+4. Unit-Digit Cycles of S₁, S₂, S₃... by Last Digit of A:
+   A ends in 2 → always 2  |  A ends in 8 → 8, 2 (len 2)
+   A ends in 4 → 4, 4, 2 (len 3)  |  A ends in 7 → 7, 7, 2 (len 3)  |  A ends in 9 → 9, 9, 2 (len 3)
+   A ends in 1 → 1, 9, 8, 9, 1, 2 (len 6)  |  A ends in 3 → 3, 7, 8, 7, 3, 2 (len 6)
+   A ends in 6 → 6, 4, 8, 4, 6, 2 (len 6)  |  A ends in 0 → 0, 8, 0, 2 (len 4)
 ```
 
-**Example 1 (Big Power via Remainder/Mod):** If x + 1/x = 5, find x⁵ + 1/x⁵.
-Options: (A) 2525  (B) 2520  (C) 2515  (D) 2425
-- Presence-of-Mind Check: P₁ = 5, P₂ = 23, P₃ = 110. Notice P₅ = P₂·P₃ − P₁ = (23 × 110) − 5.
-- Unit digit: (3 × 0) − 5 → ends in **5** (eliminates B).
-- Mod 4 check: k = 5 ≡ 1 (mod 4), so:
-  - P₁ ≡ 1 (mod 4)
-  - P₂ ≡ 1² − 2 ≡ 3 (mod 4)
-  - P₃ ≡ (1 × 3) − 1 ≡ 2 (mod 4)
-  - P₅ ≡ (P₂ × P₃) − P₁ ≡ (3 × 2) − 1 = 5 ≡ **1 (mod 4)**!
-- Check last 2 digits mod 4: (A) 25 → remainder **1** ✓ | (C) 15 → remainder 3 ✗.
-- Size check between (A) 2525 and (D) 2425: 23 × 110 = 2530, minus 5 = **2,525** ✓.
+**Example 1 (5th Power 3-Property Filter — 5 Seconds!):** If x + 1/x = 6, find x⁵ + 1/x⁵.
+Options: (A) 6276  (B) 2726  (C) 6726  (D) 7662
+- P1 (Same unit digit = 6): Eliminates (D) 7662.
+- P2 (Divisible by 6 → digit sum ÷ 3): (A) 21 ✓ | (B) 17 ✗ | (C) 21 ✓.
+- P3 (Same mod 4 as 6 → remainder 2): (A) 76 ÷ 4 = rem 0 ✗ | (C) 26 ÷ 4 = rem **2** ✓!
+- Answer: **(C) 6,726**
 
-**Example 2 (Pure Remainder Presence of Mind):** What is the remainder when (17²⁵ + 19²⁵) is divided by 18?
-- Step 1: 17 ≡ −1 (mod 18) and 19 ≡ +1 (mod 18).
-- Step 2: (−1)²⁵ + (+1)²⁵ = −1 + 1 = **0**! (Solved in 3 seconds!)
+**Example 2 (6th Power with Negative Digital Sum):** If x + 1/x = 6, find x⁶ + 1/x⁶.
+Options: (A) 39204  (B) 39202  (C) 39206  (D) 39208
+- Step 1: S₂ = 6² − 2 = 34 → DS = 3 + 4 = 7 → replace with **−2**!
+- Step 2: S₆ = S₂³ − 3S₂ → (−2)³ − 3(−2) = −8 + 6 = −2 → −2 + 9 = **7**.
+- Check option (B) 39202: drop 9, 3+2+0+2 = **7** → **(B) 39,202**!
 
-**Example 3 (Quick Factor/Divisibility Option Trap):** Find the value of 19 × 27 × 11 + 88 × 9.
-Options: (A) 6435  (B) 6428  (C) 6395  (D) 6412
-- Presence of Mind: Both terms contain **11** (11 and 88 = 8×11) AND both terms contain **9** (27 = 3×9 and 9)!
-- So the exact answer MUST be divisible by **9 × 11 = 99**!
-- Check options for divisibility by 9 (digit sum) first:
-  - (A) 6+4+3+5 = **18** (divisible by 9!) and alternating sum (6+3) − (4+5) = **0** (divisible by 11!).
-  - (B) DS 20 ✗, (C) DS 23 ✗, (D) DS 13 ✗.
-- Answer: **(A) 6,435** *(zero multiplication done!)*
+**Example 3 (4th Power Pure Unit-Digit Trick):** If x + 1/x = 8, find x⁴ + 1/x⁴.
+- Step 1: S₂ ends in 8² − 2 → 4 − 2 = 2 (no need to compute 62!).
+- Step 2: S₄ ends in 2² − 2 = **2** (matches **3,842** instantly!).
+
+**Example 4 (Giant Powers via Doubling, Tripling & 5th-Power):**
+- If x + 1/x = 7, unit digit of x⁶²⁵ + 1/x⁶²⁵ (5⁴): Unit digit stays **7** at every ×5 step!
+- If x + 1/x = 7, digital sum of x⁷²⁹ + 1/x⁷²⁹ (3⁶): 7 → −2; (−2)³ − 3(−2) = −2 forever ⇒ DS = −2 + 9 = **7**!
+- If x + 1/x = 6, unit digit of x¹⁰²⁴ + 1/x¹⁰²⁴ (2¹⁰): S₁=6 → S₂=4 → S₄=4 → stays **4**!
+- If x + 1/x = 8, unit digit of x¹⁵ + 1/x¹⁵: First S₅ ends in 8 (5th-power rule); then S₁₅ = S₅³ − 3S₅ → 8³ − 3(8) = 512 − 24 → **8**!
+- If x + 1/x = 4, unit digit of x²⁷⁰⁰ + 1/x²⁷⁰⁰: From cycle `4, 4, 2` (len 3), since 2700 mod 3 = 0 → **2**!
+
+**Example 5 (Last-Two-Digits Elimination Trick when Unit Digit & DS Tie):** Find a³ + b³ + c³ − 3abc if a + b + c = 17, ab + bc + ca = 21.
+Options: (A) 3100  (B) 3842  (C) 4022  (D) 5032
+- Value = 17 × (17² − 3 × 21). If (B) and (C) tie on unit digit (2) and DS (8), compute **only last 2 digits**:
+- 17² = 289 → 89. So 17 × (89 − 63) = 17 × 26 = 442 → ends in **42** ⇒ **(B) 3,842**!
+
+**Example 6 (Factor Divisibility Trap):** 19 × 27 × 11 + 88 × 9.
+- Both terms contain **11** and **9** ⇒ answer MUST be divisible by **99** (only **6,435** works!).
 
 ---
 
-### 13.6 Continued Fractions & Infinite Nested Radicals
+### 13.6 Last Two / Three Digits (`mod 100`, `mod 1000`) & Divisor Lookup
+
+```text
+Divisor → Best Shortcut:
+  9     → Digital Sum cycle (max len 6)       |  10    → Last 1 digit (max len 4)
+  100   → Keep ONLY last 2 digits at each step|  1000  → Keep ONLY last 3 digits at each step
+  10ⁿ   → Keep ONLY last n digits             |  Multi-divisor D (k×d): aⁿ mod d = (aⁿ mod D) mod d
+```
+
+**Examples (Repeated Squaring Keeping Only Last 2 or 3 Digits):**
+- **3¹⁶ ÷ 100:** 3² = 9 → 3⁴ = 81 (or −19) → 3⁸ = (−19)² = 361 → 61 → 3¹⁶ = 61² = 3721 → **21**.
+- **7²⁰²⁷ ÷ 100:** Cycle of 7 mod 100 is (07, 49, 43, 01) since 7⁴ = 2401 → 01. 2027 mod 4 = 3 → **43**.
+- **7¹⁸ ÷ 100:** 18 mod 4 = 2 → 2nd element = **49**.
+- **12⁸ ÷ 1000:** 12² = 144 → 12⁴ = 144² = 20736 → 736 → 12⁸ = 736² = 541696 → **696**.
+
+---
+
+### 13.7 Continued Fractions & Infinite Nested Radicals
 
 ```text
 1. Infinite Nested Square Roots:
