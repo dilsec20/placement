@@ -16,7 +16,8 @@
 9. [Defence, Paramilitary Forces & Joint Military Exercises](#9-defence-paramilitary--military-exercises)
 10. [Major Central Government Schemes (Flagship)](#10-major-central-government-schemes)
 11. [Five-Year Plans of India (1951–2017) — Quick Static GK Table](#11-five-year-plans-of-india-19512017--quick-static-gk-table)
-12. [Questions SSC Can Ask (High-Probability Static GK MCQs)](#12-questions-ssc-can-ask-high-probability-static-gk-mcqs)
+12. [Who Does What? RBI vs Finance Ministry vs NITI Aayog vs CSO/NSSO/WPI](#12-who-does-what-rbi-vs-finance-ministry-vs-niti-aayog-vs-csonssowpi)
+13. [Questions SSC Can Ask (High-Probability Static GK MCQs)](#13-questions-ssc-can-ask-high-probability-static-gk-mcqs)
 
 ---
 
@@ -342,7 +343,53 @@ India shares **15,106.7 km** land border with **7 countries** (Order from longes
 
 ---
 
-## 12. Questions SSC Can Ask (High-Probability Static GK MCQs)
+## 12. Who Does What? RBI vs Finance Ministry vs NITI Aayog vs CSO/NSSO/WPI
+
+> SSC loves asking **"Which body releases / prints / controls X?"** — keep this clear separation table handy so you never mix up **RBI, Finance Ministry, NITI Aayog, Finance Commission, CSO/NSO, WPI, and Labour Bureau**!
+
+### A. Core Policy, Budget, Currency & Planning Bodies
+| Body | Type / Parent Ministry | Main Role & Policy | Currency / Funds / Key Reports |
+| :--- | :--- | :--- | :--- |
+| **RBI (Reserve Bank of India)** | Statutory Central Bank *(RBI Act, 1934; est. 1 Apr 1935; Nationalised 1949)* | **Monetary Policy** (MPC — 6 members, chaired by RBI Governor): controls **Repo, Reverse Repo, SDF, MSF, CRR, SLR**, inflation targeting (**4% ± 2%**), regulates **Commercial/Small/Payment Banks & NBFCs**, manages **Forex Reserves & FEMA**, acts as Banker to Govt & Lender of Last Resort | Prints & issues **₹2, ₹5, ₹10, ₹20, ₹50, ₹100, ₹200, ₹500 notes** *(signed by RBI Governor)*; **DOES NOT** make Union Budget or collect taxes |
+| **Ministry of Finance (MoF)** *(Govt of India)* | Union Executive Ministry *(6 Departments below)* | **Fiscal Policy**: prepares **Union Budget & Economic Survey**, manages Govt **Taxation, Borrowing, Subsidies, Fiscal Deficit**, allocates budget funds to Ministries, manages PSU disinvestment & sovereign debt | Issues **₹1 note & ALL coins** *(Coinage Act, 2011; ₹1 note signed by **Finance Secretary**, NOT RBI Governor!)* |
+| **NITI Aayog** | Non-constitutional, Non-statutory Executive **Think Tank** *(est. 1 Jan 2015)* | Long-term policy design (**Bottom-Up** approach), **Cooperative & Competitive Federalism**, **SDG India Index**, **National MPI**, **Health/Water/Innovation/Export Indices**, **Aspirational Districts & Blocks**, **Atal Innovation Mission** | **NO power to allocate funds** to States or Ministries *(unlike old Planning Commission)* |
+| **Finance Commission** | **Constitutional Body** *(Article 280; formed every 5 yrs)* | Recommends **tax devolution formula** (vertical & horizontal sharing of central taxes between Centre & States) + **Grants-in-Aid** *(15th FC: N. K. Singh; 16th FC: Dr. Arvind Panagariya for 2026–31)* | Advisory recommendations on **Centre–State revenue sharing** *(NOT GST rates)* |
+| **GST Council** | **Constitutional Body** *(Article 279A; Chaired by Union Finance Minister)* | Joint Centre–State council that decides **GST tax slabs, rates, exemptions & thresholds** | Only decides **GST rules/rates** *(actual collection done by CBIC)* |
+| **CAG (Comptroller & Auditor General)** | **Constitutional Body** *(Article 148)* | **Audits** accounts of Union, State Govts & PSUs **after** money is spent *(friend, philosopher & guide of Public Accounts Committee)* | Audits spending — **DOES NOT** release or control budget money |
+
+### B. Inside the Ministry of Finance — The 6 Departments (Don't Confuse!)
+| Department | Exact Work Classified Under It |
+| :--- | :--- |
+| **1. Dept. of Economic Affairs (DEA)** | Prepares **Union Budget**, **Economic Survey** *(Chief Economic Adviser)*, prints **₹1 note & coins**, manages Forex/IMF/World Bank relations & Capital Markets policy |
+| **2. Dept. of Expenditure** | Controls Central Govt **spending**, **Pay Commissions**, releases grants/transfers to States, procurement rules (GFR) |
+| **3. Dept. of Revenue** | Tax collection via **CBDT** (*Direct Taxes*: Income Tax, Corporate Tax, STT) and **CBIC** (*Indirect Taxes*: GST, Customs, Excise on fuel/alcohol) |
+| **4. Dept. of Financial Services (DFS)** | Policy oversight of **Public Sector Banks, Insurance (LIC), RRBs, NABARD, SIDBI, Mudra, Jan Dhan Yojana** |
+| **5. DIPAM** *(Investment & Public Asset Mgmt)* | Handles **Privatisation, Disinvestment & Strategic Sale** of Govt shares in PSUs |
+| **6. Dept. of Public Enterprises (DPE)** | Policy & performance monitoring of **Central PSUs**, Maharatna / Navratna / Miniratna status |
+
+### C. Statistical, Inflation & Financial Sector Agencies (Classic SSC Traps!)
+| Agency / Body | Parent Ministry | Exact Work & Reports Released (SSC Trap Alert!) |
+| :--- | :--- | :--- |
+| **CSO** *(Central Statistics Office)* | MoSPI *(Ministry of Statistics & Programme Implementation)* | Historically calculated **GDP / National Income (GVA, NNP)**, **IIP (Index of Industrial Production)** & **CPI (Urban/Rural/Combined)** |
+| **NSSO** *(National Sample Survey Office)* | MoSPI | Conducted nationwide sample surveys: **PLFS (Unemployment)**, **Household Consumer Expenditure & Poverty surveys** |
+| **NSO** *(National Statistical Office)* | **MoSPI** *(Formed May 2019 by merging CSO + NSSO)* | **Single official agency today** releasing **GDP**, **IIP**, **CPI-Combined** *(headline retail inflation)*, and **PLFS Unemployment** data |
+| **Office of the Economic Adviser (OEA)** | **Ministry of Commerce & Industry** *(DPIIT)* | Publishes **WPI (Wholesale Price Index)** and **Index of Eight Core Industries (ICI)** *(NOT MoSPI/RBI!)* |
+| **Labour Bureau** | **Ministry of Labour & Employment** | Publishes **CPI-IW** *(Industrial Workers — used to calculate Govt **Dearness Allowance / DA**)*, **CPI-AL** *(Agri Labourers)*, and **CPI-RL** *(Rural Labourers)* |
+| **DPIIT** *(Dept. for Promotion of Industry & Internal Trade)* | Ministry of Commerce & Industry | **FDI policy**, **Make in India**, **Startup India**, Ease of Doing Business, **GI Tags & Patents (CGPDTM)** |
+| **SEBI** | Statutory *(1992)* under MoF oversight | Regulates **Stock Exchanges (BSE/NSE), Mutual Funds, Commodity Derivatives** *(merged FMC in 2015)* |
+| **IRDAI / PFRDA** | Statutory regulators under MoF oversight | **IRDAI:** Insurance sector (Hyderabad HQ) · **PFRDA:** Pension funds, **NPS & Atal Pension Yojana** |
+
+### D. 8 Instant "Who Does It?" SSC Memory Lines
+- **Monetary Policy & ₹2–₹500 notes** → **RBI** | **Fiscal Policy, Budget, ₹1 note & all coins** → **Ministry of Finance**
+- **Retail Inflation (CPI-Combined), GDP, IIP, Unemployment (PLFS)** → **NSO (formerly CSO + NSSO) under MoSPI**
+- **Wholesale Inflation (WPI) & 8 Core Industries** → **Office of Economic Adviser, Ministry of Commerce & Industry**
+- **CPI-IW (used for Govt Dearness Allowance)** → **Labour Bureau, Ministry of Labour**
+- **Tax Sharing between Centre & States** → **Finance Commission (Art. 280)** | **GST Rates** → **GST Council (Art. 279A)**
+- **Policy Think Tank & SDG/MPI/Health Indices (Zero fund power)** → **NITI Aayog**
+
+---
+
+## 13. Questions SSC Can Ask (High-Probability Static GK MCQs)
 
 1. **Where is the headquarters of the International Court of Justice (ICJ) located?**
    A. Geneva | B. New York | C. The Hague | D. Vienna
@@ -437,6 +484,30 @@ India shares **15,106.7 km** land border with **7 countries** (Order from longes
 31. **Which constitutional or non-constitutional body gave final approval to India's Five-Year Plans?**
     A. Finance Commission | B. Reserve Bank of India | C. National Development Council (NDC) | D. Inter-State Council
     - **Answer:** **C.** National Development Council (NDC, set up 6 August 1952).
+32. **Who signs the One Rupee (₹1) currency note in India?**
+    A. RBI Governor | B. Union Finance Minister | C. Finance Secretary (Ministry of Finance) | D. President of India
+    - **Answer:** **C.** Finance Secretary (all notes ₹2 and above are issued & signed by the RBI Governor).
+33. **In 2019, which two statistical bodies under MoSPI were merged to form the National Statistical Office (NSO)?**
+    A. RBI & SEBI | B. CSO & NSSO | C. NITI Aayog & Finance Commission | D. Labour Bureau & OEA
+    - **Answer:** **B.** Central Statistics Office (CSO) and National Sample Survey Office (NSSO).
+34. **Which ministry/office publishes India's Wholesale Price Index (WPI) and Index of Eight Core Industries?**
+    A. Reserve Bank of India | B. NSO (MoSPI) | C. Office of Economic Adviser (Ministry of Commerce & Industry) | D. NITI Aayog
+    - **Answer:** **C.** Office of Economic Adviser, DPIIT (Ministry of Commerce & Industry) — whereas CPI-Combined & GDP are released by NSO (MoSPI).
+35. **Which index is used to revise Dearness Allowance (DA) for Central Government employees, and who releases it?**
+    A. WPI by RBI | B. CPI-IW by Labour Bureau | C. GDP Deflator by MoF | D. CPI-Combined by NITI Aayog
+    - **Answer:** **B.** CPI-IW (Industrial Workers), published by the Labour Bureau (Ministry of Labour & Employment).
+36. **Which body determines Fiscal Policy and prepares the Economic Survey & Union Budget in India?**
+    A. Reserve Bank of India | B. NITI Aayog | C. Ministry of Finance (Dept. of Economic Affairs) | D. Finance Commission
+    - **Answer:** **C.** Ministry of Finance (RBI manages Monetary Policy).
+37. **Which of the following bodies has NO power to allocate funds to States or Union Ministries?**
+    A. Ministry of Finance | B. Finance Commission | C. NITI Aayog | D. Both B & C
+    - **Answer:** **C.** NITI Aayog is strictly a policy think tank with zero fund-allocation powers.
+38. **Direct taxes (Income Tax, Corporate Tax) and Indirect taxes (GST, Customs) are administered respectively by which two boards under the Department of Revenue?**
+    A. SEBI & IRDAI | B. CBDT & CBIC | C. CSO & NSSO | D. DIPAM & DFS
+    - **Answer:** **B.** CBDT (Central Board of Direct Taxes) and CBIC (Central Board of Indirect Taxes and Customs).
+39. **Who chairs India's 16th Finance Commission (for the 2026–2031 award period)?**
+    A. N. K. Singh | B. Dr. Arvind Panagariya | C. Y. V. Reddy | D. Suman Bery
+    - **Answer:** **B.** Dr. Arvind Panagariya (15th FC was chaired by N. K. Singh).
 
 ---
 *📌 Pair this file with Chapters 08–12 and `14_Current_Affairs_2025_2026.md` for complete General Awareness coverage!*
