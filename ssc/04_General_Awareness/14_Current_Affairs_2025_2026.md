@@ -955,15 +955,49 @@
 | **ICC Men's Cricket** | Champions Trophy 2025 — India | T20 World Cup 2026 — India |
 | **IPL Winner** | RCB (beat PBKS — maiden) | RCB (beat GT — back-to-back) |
 
-### 2026 India Global Index Rankings Snapshot
-| Index | Rank | Score / Key Highlight |
-| :--- | :---: | :--- |
-| **Global Innovation Index (GII)** | **38th** | Out of 139 economies (WIPO) |
-| **Human Development Index (HDI)** | **127th** | Score **0.700** — entered *"High Human Development"* tier |
-| **World Happiness Report** | **116th** | Out of 147 countries |
-| **Global Hunger Index (GHI)** | **100th** | Score **24.1** (*"Serious"* category) |
-| **World Press Freedom Index** | **157th** | Out of 180 countries (RSF) |
-| **CCPI 2027** | **28th** | Top 3 empty; *"High"* in Renewable Energy |
+### Global Indices, Reports & Releasing Bodies (2025–2026 Master Table)
+> SSC frequently asks **both India's Rank AND the Releasing Body / University / Organization** (e.g., WEF vs UNDP vs WIPO vs Yale/Columbia vs IMF/World Bank).
+
+| Index / Report | Released By (Body / Department / University) | India's Rank | Score / Key Highlight |
+| :--- | :--- | :---: | :--- |
+| **World Economic Outlook (WEO)** | **IMF** *(International Monetary Fund)* | **#1** major economy growth | Projected India's real GDP growth at **~7.0%** |
+| **Logistics Performance Index (LPI)** | **World Bank** | **38th** (of 139) | Jumped from 44th (2018); **22nd** in International Shipments |
+| **Human Development Index (HDI)** | **UNDP** *(United Nations Development Programme)* | **127th** (of 193) | Score **0.700** — entered *"High Human Development"* tier |
+| **Global Innovation Index (GII)** | **WIPO** *(World Intellectual Property Organization)* | **38th** (of 139) | Leads lower-middle-income & Central/Southern Asia group |
+| **Global Gender Gap Report** | **WEF** *(World Economic Forum)* | **131st** | Gender parity score **64.5%** |
+| **Energy Transition Index (ETI)** | **WEF** *(World Economic Forum)* | **70th** *(2026)* | Improved from 71st (2025) due to renewable & grid push |
+| **World Competitiveness Ranking** | **IMD** *(International Institute for Management Development, Switzerland)* | **41st** (of 69) | Measures economic performance, govt & business efficiency |
+| **Environmental Performance Index (EPI)** | **Yale University & Columbia University** *(USA)* | **176th** (of 177) | India disputes methodology (low scores on air quality) |
+| **World Happiness Report** | **Oxford Wellbeing Research Centre, Gallup & UN SDSN** | **116th** (of 147) | Life evaluations & subjective well-being |
+| **Global Hunger Index (GHI)** | **Welthungerhilfe & Concern Worldwide** *(European NGOs)* | **100th** (of 122) | Score **24.1** (*"Serious"* hunger category) |
+| **World Press Freedom Index** | **Reporters Without Borders (RSF)** *(Paris)* | **157th** (of 180) | *"Very serious"* category |
+| **Corruption Perceptions Index (CPI)** | **Transparency International** *(Berlin)* | **91st** (of 182) | Score **39 / 100** (improved from 96th earlier) |
+| **Global Peace Index (GPI)** | **Institute for Economics & Peace (IEP)** *(Sydney)* | **127th** (of 163) | Down from 115th in 2025 |
+| **Rule of Law Index** | **World Justice Project (WJP)** | **88th** (of 143) | Overall score **0.48** (86th in 2025) |
+| **Climate Change Performance Index (CCPI 2027)** | **Germanwatch, NewClimate Institute & CAN** | **28th** | Released at COP31; Top 3 left empty; India rated *"High"* in Renewables |
+| **Global Firepower Index** | **Global Firepower (GFP)** | **4th** (of 145) | 4th strongest military globally (after USA, Russia, China) |
+| **Military Spending & Arms Imports** | **SIPRI** *(Stockholm International Peace Research Institute)* | **5th** (Spending) · **2nd** (Importer) | 2021–25 arms import share ~8.2% (behind Ukraine) |
+| **Henley Passport Index** | **Henley & Partners** *(London)* | **75th–84th** | Fluctuates quarterly based on visa-free destinations |
+
+#### ❓ Quick Expected MCQs on Global Indices & Releasing Bodies
+1. **Which university duo releases the Environmental Performance Index (EPI), where India ranked 176th?**
+   A. Oxford & Cambridge | B. Yale & Columbia | C. Harvard & MIT | D. Stanford & Princeton
+   - **Answer:** **B.** Yale University and Columbia University.
+2. **Who publishes the Global Gender Gap Index and Energy Transition Index?**
+   A. UNDP | B. World Bank | C. World Economic Forum (WEF) | D. IMF
+   - **Answer:** **C.** World Economic Forum (WEF).
+3. **Which organization releases the Global Innovation Index (India ranked 38th)?**
+   A. WTO | B. WIPO | C. UNESCO | D. IMD
+   - **Answer:** **B.** World Intellectual Property Organization (WIPO).
+4. **The World Competitiveness Ranking (India: 41st) is released annually by which institution?**
+   A. WEF | B. IMF | C. IMD (Switzerland) | D. OECD
+   - **Answer:** **C.** IMD (International Institute for Management Development).
+5. **Which organization publishes the Global Peace Index (IEP) vs Corruption Perceptions Index?**
+   A. Both by RSF | B. IEP & Transparency International respectively | C. WJP & World Bank respectively | D. Germanwatch & UNDP respectively
+   - **Answer:** **B.** Global Peace Index by Institute for Economics & Peace (IEP); Corruption Perceptions Index by Transparency International.
+6. **India's Logistics Performance Index (38th rank) and World Economic Outlook (~7.0% growth) are released by which two bodies respectively?**
+   A. WTO & WEF | B. World Bank & IMF | C. UNDP & OECD | D. ADB & RBI
+   - **Answer:** **B.** Logistics Performance Index by World Bank; World Economic Outlook by IMF.
 
 ### Major 2026 Books, Obituaries & ISRO 2025–2026 Missions
 - **Important 2026 Books & Authors:**
