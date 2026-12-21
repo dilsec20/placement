@@ -561,6 +561,8 @@ Rate (R%)               = (1-year SI ÷ P) × 100
 
 ## Concept 7: Compound Interest — Basic Formula, Ratio Method & Tree Method (2, 3 & 4 Years)
 
+![Concept 7 & 14: 3-Year CI Tree Method](./images/sci_ci_tree_method.svg)
+
 ### Theory
 
 • In compound interest, interest earned each year is added to the principal, so the next year's interest is calculated on the new increased amount.
@@ -922,6 +924,8 @@ General Gap Δt Years (A₁ at t₁, A₂ at t₂, Δt = t₂ - t₁):
 ---
 
 ## Concept 11: 2-Year Difference Between CI and SI: D2 = P(R/100)²
+
+![Concept 11 & 12: SI vs CI Growth & D3/D2 Ratio Trick](./images/sci_si_vs_ci_curve.svg)
 
 ### Theory
 

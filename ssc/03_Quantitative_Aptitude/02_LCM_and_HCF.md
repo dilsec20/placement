@@ -32,6 +32,8 @@
 
 ## Concept 1: Prime Factorization & Common Division Methods for LCM and HCF
 
+![Concept 1 & 5: Prime Factor Venn View & LCM x HCF](./images/lcm_hcf_venn_factors.svg)
+
 ### Theory & Formulas
 
 1. Core Definitions
@@ -1104,6 +1106,8 @@ A positive integer is a perfect cube if and only if every exponent in its prime 
 ---
 
 ## Concept 10: Least Number Leaving the Same Remainder r When Divided by a, b, c
+
+![Concept 10, 11 & 14: LCM vs HCF Remainder Patterns](./images/lcm_remainder_cases.svg)
 
 ### Theory & Formulas
 

@@ -148,6 +148,13 @@ Trailing zeros in n!    = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ...
 - 2¹⁰⁵ ÷ 48: 48 = 16 × 3 = 2⁴ × 3. Cancel 16: 16 × (2¹⁰¹ mod 3) = 16 × 2 = **32**.
 - 6²⁰²⁷ ÷ 72: 6³ = 216 = 72 × 3 → remainder **0** immediately!
 
+
+### Visual Quick-Reference Diagrams
+
+![Unit Digit Three-Bucket Shortcut](./images/ns_unit_digit_cycles.svg)
+
+![Power Remainder & Cyclicity Method](./images/ns_remainder_cycle.svg)
+
 ---
 
 ## 2. LCM & HCF
@@ -191,6 +198,11 @@ Greatest divisor leaving remainders r₁, r₂, r₃ on a, b, c
 - Differences: 91 − 43 = 48, 183 − 91 = 92, 183 − 43 = 140.
 - Answer: HCF(48, 92, 140) = **4**
 
+
+### Visual Quick-Reference Diagrams
+
+![LCM vs HCF Remainder Patterns](./images/lcm_remainder_cases.svg)
+
 ---
 
 ## 3. Percentage
@@ -226,6 +238,11 @@ Constant Expenditure Rule:
 - Compare (100 ± price%) directly to (100 ± expenditure%).
 - E.g. Price +20% (120) and Expenditure +8% (108): Consumption changes from 120 → 108, a drop of 12/120 = **10%**.
 
+
+### Visual Quick-Reference Diagrams
+
+![Price x Consumption = Expenditure](./images/pct_price_consumption.svg)
+
 ---
 
 ## 4. Profit, Loss & Discount
@@ -250,6 +267,11 @@ Dishonest Shopkeeper:
 - Apply successive +40% and −25%:
 - 40 − 25 − (40 × 25)/100 = 15 − 10 = **5% profit**
 
+
+### Visual Quick-Reference Diagrams
+
+![Golden CP-MP-SP Bridge](./images/pld_cp_sp_mp_triangle.svg)
+
 ---
 
 ## 5. Ratio, Proportion, Mixture & Average
@@ -272,6 +294,13 @@ Wrong entry corrected:
 **Example:** From 40 L milk, 4 L is removed and replaced with water twice. Find milk left.
 - Step 1: Remaining fraction each time = 1 − 4/40 = 9/10.
 - Step 2: 40 × (9/10)² = 40 × 0.81 = **32.4 L**
+
+
+### Visual Quick-Reference Diagrams
+
+![Mixture & Alligation Cross Diagram](./images/rpa_alligation_cross.svg)
+
+![Average Balance & Replacement](./images/rpa_average_deviation.svg)
 
 ---
 
@@ -301,6 +330,11 @@ Rate from 2-year SI & CI:
 - Step 2: R = (20 / 200) × 100 = **10%**.
 - Step 3: 10% of P = 200 → P = **₹2,000**.
 
+
+### Visual Quick-Reference Diagrams
+
+![3-Year CI Tree Method](./images/sci_ci_tree_method.svg)
+
 ---
 
 ## 7. Time, Work & Pipes-Cisterns
@@ -319,6 +353,11 @@ Leaving k days BEFORE completion:
 - Step 1: Total work = LCM(12, 18) = 36 units. Efficiencies: A = 3, B = 2.
 - Step 2: Add back A's 3 missing days: 36 + (3 × 3) = 45 units.
 - Step 3: Total days = 45 ÷ (3 + 2) = **9 days**
+
+
+### Visual Quick-Reference Diagrams
+
+![LCM Total-Work Method & Add-Back Trick](./images/twp_lcm_efficiency.svg)
 
 ---
 
@@ -517,6 +556,13 @@ If a, b, c have equal gap d    →  a³ + b³ + c³ − 3abc = 3d²(a + b + c)
 
 Pie Chart Angles:   100% = 360°  |  1% = 3.6°  |  5% = 18°  |  25% = 90°
 ```
+
+
+### Visual Quick-Reference Diagrams
+
+![Algebra Power Ladder (x +- 1/x = k)](./images/alg_power_ladder.svg)
+
+![Pie Chart DI (3.6 deg = 1%)](./images/di_pie_chart_36deg.svg)
 
 ---
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 11: Power Remainder &amp; Cyclicity Method</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Find small power leaving +1 or −1 mod d, then divide exponent by Cycle Length</text>
+  <rect x="28" y="78" width="324" height="114" rx="9" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="190" y="102" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Case 1: aᵏ ≡ +1 (mod d)  →  Cycle = k</text>
+  <text x="190" y="128" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Ex: 2¹⁰ ÷ 7   since  2³ = 8 ≡ +1 (mod 7)</text>
+  <text x="190" y="152" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Cycle = (2, 4, 1), length = 3</text>
+  <text x="190" y="174" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">10 mod 3 = 1 → 1st term = 2  (If 9 mod 3=0 → 1)</text>
+  <rect x="368" y="78" width="324" height="114" rx="9" fill="#161b22" stroke="#f43f5e" stroke-width="2"/>
+  <text x="530" y="102" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Case 2: aᵏ ≡ −1 (mod d)  →  Cycle = 2k</text>
+  <text x="530" y="128" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Ex: 6²⁰²⁷ ÷ 37   since  6² = 36 ≡ −1 (mod 37)</text>
+  <text x="530" y="152" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">When d = a² + 1 → 4-cycle: (a, d−1, d−a, 1)</text>
+  <text x="530" y="174" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">2027 mod 4 = 3 → d − a = 37 − 6 = 31</text>
+  <rect x="28" y="206" width="664" height="102" rx="9" fill="#161b22" stroke="#10b981" stroke-width="2"/>
+  <text x="360" y="230" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Euler's Totient Shortcut (when HCF(a, d) = 1)</text>
+  <text x="360" y="255" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">a^φ(d) ≡ 1 (mod d)     where  φ(prime p) = p − 1  |  φ(p·q) = (p−1)(q−1)</text>
+  <text x="360" y="280" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Common Factor Cancellation:  (k·A) mod (k·D) = k × (A mod D)   [Ex: 2⁸² mod 96 = 32×(2⁷⁷ mod 3) = 64]</text>
+  <rect x="24" y="326" width="672" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="351" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Zero-Remainder Rule: If n mod cycle == 0, ALWAYS pick the LAST element (+1)!</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 14 &amp; 17: Pipes &amp; Cisterns — Alternate Cycle Trap</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">When Inlet (+A) &amp; Outlet (−B) Work Alternately, Save the Last Fill Step!</text>
+  <rect x="44" y="110" width="150" height="170" rx="9" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <rect x="48" y="156" width="142" height="120" rx="4" fill="#58a6ff" fill-opacity="0.22"/>
+  <line x1="48" y1="156" x2="190" y2="156" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <text x="119" y="140" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Top-Off (+6 u)</text>
+  <text x="119" y="215" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Safe Net Zone</text>
+  <text x="119" y="236" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Tank Cap = LCM</text>
+  <line x1="74" y1="78" x2="74" y2="108" stroke="#10b981" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+  <text x="120" y="94" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">+A (+6/hr)</text>
+  <line x1="194" y1="260" x2="232" y2="260" stroke="#f43f5e" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
+  <text x="224" y="246" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">−B (−4/hr)</text>
+  <rect x="258" y="82" width="434" height="224" rx="9" fill="#161b22" stroke="#161b22" stroke-width="2"/>
+  <text x="475" y="108" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Why 60 ÷ (6 − 4) = 30 Cycles is WRONG ⚠️</text>
+  <line x1="284" y1="248" x2="670" y2="248" stroke="#e6edf3" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="284" y1="128" x2="670" y2="128" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <text x="628" y="123" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Full = 60 u</text>
+  <polyline points="295,248 330,196 365,230 400,178 435,212 470,160 505,194 540,142" fill="none" stroke="#58a6ff" stroke-width="2.5"/>
+  <line x1="540" y1="142" x2="575" y2="128" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4,3"/>
+  <text x="475" y="270" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Step 1: Hold back Fill = 60 − 6 = 54 u  ⇒  27 cycles (+2/cycle) = 54 hrs</text>
+  <text x="475" y="290" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Step 2: In the 55th hour, +A fills final +6 u → FULL! (Not 60 hrs!)</text>
+  <rect x="24" y="326" width="672" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="351" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">ALWAYS reserve the last positive inlet stroke BEFORE dividing by net cycle gain!</text>
+</svg>

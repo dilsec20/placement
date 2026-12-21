@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 13: Election Vote Funnel (Sequential Branching)</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Track % of Total vs % of Valid Votes Carefully — Single-Line Chain Method</text>
+  <rect x="245" y="76" width="230" height="42" rx="9" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="360" y="102" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Total Enrolled Voters (V)</text>
+  <line x1="360" y1="118" x2="360" y2="142" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+  <line x1="360" y1="130" x2="165" y2="130" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="165" y1="130" x2="165" y2="148" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
+  <rect x="48" y="150" width="210" height="44" rx="9" fill="#161b22" stroke="#f43f5e" stroke-width="2"/>
+  <text x="153" y="170" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Did Not Vote (−d%)</text>
+  <text x="153" y="186" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Remaining = V × (1 − d/100)</text>
+  <rect x="282" y="146" width="156" height="42" rx="9" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="360" y="171" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Votes Cast</text>
+  <line x1="360" y1="188" x2="360" y2="214" stroke="#10b981" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+  <line x1="360" y1="200" x2="165" y2="200" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="165" y1="200" x2="165" y2="218" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
+  <rect x="48" y="220" width="210" height="44" rx="9" fill="#161b22" stroke="#f43f5e" stroke-width="2"/>
+  <text x="153" y="240" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Invalid Votes (−i% or −k)</text>
+  <text x="153" y="256" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Always deduct BEFORE splitting</text>
+  <rect x="274" y="216" width="172" height="42" rx="9" fill="#161b22" stroke="#10b981" stroke-width="2"/>
+  <text x="360" y="241" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Valid Votes (100%)</text>
+  <line x1="360" y1="258" x2="260" y2="282" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+  <line x1="360" y1="258" x2="520" y2="282" stroke="#a371f7" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+  <rect x="160" y="282" width="200" height="34" rx="9" fill="#161b22" stroke="#f59e0b" stroke-width="2"/>
+  <text x="260" y="304" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Winner: w% of Valid</text>
+  <rect x="420" y="282" width="220" height="34" rx="9" fill="#161b22" stroke="#a371f7" stroke-width="2"/>
+  <text x="530" y="304" fill="#a371f7" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Loser: (100 − w)% of Valid</text>
+  <rect x="470" y="146" width="222" height="112" rx="9" fill="#161b22" stroke="#161b22" stroke-width="2"/>
+  <text x="581" y="170" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Margin Shortcut</text>
+  <text x="581" y="194" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Margin = (2w − 100)% × Valid</text>
+  <text x="581" y="218" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">If Winner got x% of TOTAL:</text>
+  <text x="581" y="238" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Loser = Valid − x% of Total</text>
+  <rect x="24" y="326" width="672" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="351" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Single-Line Chain (when all % sequential): V × (Cast%) × (Valid%) × (2w − 100)% = Margin</text>
+</svg>

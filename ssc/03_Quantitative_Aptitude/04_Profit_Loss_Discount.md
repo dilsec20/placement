@@ -976,6 +976,8 @@ Use the 100-Unit Chain Method:
 
 ## Concept 9: Dishonest Shopkeeper — False Weight at CP & Promise to Sell at Cost Price
 
+![Concept 9 & 10: Dishonest Shopkeeper Multiplier Chain](./images/pld_dishonest_shopkeeper.svg)
+
 ### Theory & Formulas
 
 ### Core Principle of False Weight
@@ -1596,6 +1598,8 @@ Isolate (100 − x)/100 to find x directly without calculating intermediate rupe
 ---
 
 ## Concept 14: Golden Relationship: MP / CP = (100 + Profit%) / (100 - Discount%)
+
+![Concept 14 & 16: Golden CP-MP-SP Bridge](./images/pld_cp_sp_mp_triangle.svg)
 
 ### Theory & Formulas
 

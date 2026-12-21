@@ -787,6 +787,8 @@ In algebraic form: (1 + x/100)(1 − x/100) = 1 − (x/100)² < 1 for every x �
 
 ## Concept 6: Price × Consumption = Expenditure (Constant Expenditure Invariance)
 
+![Concept 6 & 7: Price x Consumption = Expenditure](./images/pct_price_consumption.svg)
+
 ### Theory & Formulas
 
 ### 1. The Fundamental Expenditure Identity
@@ -1828,6 +1830,8 @@ Master Formula (Two-Student Comparison):
 
 ## Concept 13: Election Vote Problems (Total Votes, Did Not Vote, Invalid Votes, Winner Margin — Sequential & Constant)
 
+![Concept 13: Election Vote Funnel](./images/pct_election_tree.svg)
+
 ### Theory & Formulas
 
 Election problems model a multi-stage vote funnel where the total electorate shrinks at each stage before being split between two candidates. Success depends entirely on identifying which base each percentage refers to and whether the reductions are sequential percentages or constant absolute counts.
@@ -1962,6 +1966,8 @@ When a fixed number k of votes are declared invalid instead of a percentage, the
 ---
 
 ## Concept 14: Venn Diagram Percentage Problems (2-Set & 3-Set Pass/Fail or Tea/Coffee)
+
+![Concept 14: 2-Set Venn Diagram](./images/pct_venn_2set.svg)
 
 ### Theory & Formulas
 

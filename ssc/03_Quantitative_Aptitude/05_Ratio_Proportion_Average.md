@@ -851,6 +851,8 @@ Always convert past or future ages carefully back to present age when asked.
 
 ## Concept 10: Mixture & Alligation — Basic Cross-Rule, Mean Value & Profit/Speed/SI Alligation Applications
 
+![Concept 10: Mixture & Alligation Cross Diagram](./images/rpa_alligation_cross.svg)
+
 ### Theory
 
 Alligation is a visual cross-rule for solving weighted average problems whenever two groups combine into one overall mean.
@@ -1030,6 +1032,8 @@ Whenever part of a uniform mixture is drawn out, the remaining mixture keeps the
 ---
 
 ## Concept 12: Repeated Replacement of Mixture
+
+![Concept 12: Repeated Draw & Replace Formula](./images/rpa_repeated_replacement.svg)
 
 ### Theory
 
@@ -1214,6 +1218,8 @@ Target Mixture Ratio (Alligation on One Component):
 ---
 
 ## Concept 14: Average Fundamentals, Deviation Trick & Averages of AP / Consecutive Even, Odd, Multiples
+
+![Concept 14, 16 & 17: Average Balance & Replacement](./images/rpa_average_deviation.svg)
 
 ### Theory
 

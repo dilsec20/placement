@@ -36,6 +36,8 @@
 
 ## Concept 1: Classification of Numbers
 
+![Concept 1: Classification Tree of Numbers](./images/ns_classification_tree.svg)
+
 ### Theory & Formulas
 
 Every number in Quantitative Aptitude belongs to a strict hierarchy under Real Numbers (R):
@@ -495,6 +497,8 @@ Since 1001 = 7 × 11 × 13 and 1000 ≡ -1 ±od{1001}:
 ---
 
 ## Concept 5: Unit Digit & Cyclicity Rules
+
+![Concept 5: Unit Digit Three-Bucket Shortcut](./images/ns_unit_digit_cycles.svg)
 
 ### Theory & Formulas
 
@@ -1243,6 +1247,8 @@ If N ≡ R ±od D and d is a factor of D (d | D), then Rem(N, d) = Rem(R, d). *(
 ---
 
 ## Concept 11: Remainders of Powers, Binomial Trick & Euler's Totient
+
+![Concept 11: Power Remainder & Cyclicity Method](./images/ns_remainder_cycle.svg)
 
 ### Theory & Formulas
 

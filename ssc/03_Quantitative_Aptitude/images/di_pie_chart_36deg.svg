@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 18: Pie Chart DI (Degrees ↔ Percentage Conversion)</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Total Circle = 100% = 360°  ⇒  1% = 3.6°  |  5% = 18°  |  25% = 90°</text>
+  <path d="M 170 195 L 170 109 A 86 86 0 0 1 256 195 Z" fill="#58a6ff" fill-opacity="0.75" stroke="#0d1117" stroke-width="2"/>
+  <path d="M 170 195 L 256 195 A 86 86 0 0 1 120 265 Z" fill="#10b981" fill-opacity="0.75" stroke="#0d1117" stroke-width="2"/>
+  <path d="M 170 195 L 120 265 A 86 86 0 0 1 88 168 Z" fill="#f59e0b" fill-opacity="0.75" stroke="#0d1117" stroke-width="2"/>
+  <path d="M 170 195 L 88 168 A 86 86 0 0 1 170 109 Z" fill="#a371f7" fill-opacity="0.75" stroke="#0d1117" stroke-width="2"/>
+  <text x="208" y="160" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">25% (90°)</text>
+  <text x="190" y="240" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">35% (126°)</text>
+  <text x="116" y="206" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">20%</text>
+  <text x="132" y="150" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">20% (72°)</text>
+  <rect x="306" y="80" width="386" height="224" rx="9" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="499" y="108" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Instant Degree ↔ % Conversions</text>
+  <line x1="324" y1="122" x2="674" y2="122" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="499" y="148" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Degree = % × 3.6    |    % = Degree × 5 / 18</text>
+  <text x="499" y="174" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">18° = 5%    |    36° = 10%    |    54° = 15%</text>
+  <text x="499" y="198" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">72° = 20%   |    90° = 25%   |   108° = 30%</text>
+  <line x1="324" y1="216" x2="674" y2="216" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="499" y="240" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Single Pie Ratios: Cancel Total! (Use % directly)</text>
+  <text x="499" y="264" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Dual Pie TRAP ⚠️: Totals Differ (T₁ ≠ T₂)!</text>
+  <text x="499" y="286" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Must multiply by T₁ vs T₂ before comparing!</text>
+  <rect x="24" y="326" width="672" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="351" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Never convert to actual ₹/tons when comparing slices inside the SAME Pie Chart!</text>
+</svg>

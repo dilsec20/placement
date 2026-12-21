@@ -124,6 +124,8 @@ a³ - b³        = (a - b)(a² + ab + b²) = (a - b)³ + 3ab(a - b)
 
 ## Concept 2: Power Ladder for x + 1/x = k (Powers 2 to 7 & Sign Flip)
 
+![Concept 2 & 3: Algebra Power Ladder (x +- 1/x = k)](./images/alg_power_ladder.svg)
+
 ### Theory
 
 • When the sum x + 1/x = k is known, the cross term 2(x)(1/x) cancels to a constant 2.
@@ -914,6 +916,8 @@ D < 0  ⇒  No real roots (complex)
 
 ## Concept 11: Linear Equations & Coordinate Geometry Essentials
 
+![Concept 11: Coordinate Geometry & Linear Equations](./images/alg_coord_lines.svg)
+
 ### Theory
 
 • A pair of linear equations in two variables represents two straight lines, so they have one solution (intersecting), zero solutions (parallel), or infinite solutions (overlapping).
@@ -1273,6 +1277,8 @@ Ladder Fraction : a₀ + 1/(a₁ + 1/(a₂ + ...))     → build sequence bottom
 
 ## Concept 15: Bar Graph DI (Absolute Comparison, Percentage Increase/Decrease, Averages & Ratios)
 
+![Concept 15-17: Bar, Stacked Bar & Line Graph DI Guide](./images/di_bar_line_visual.svg)
+
 ### Theory
 
 • A single bar graph displays one quantity across categories or years using rectangular bars of equal width.
@@ -1531,6 +1537,8 @@ Savings %                 = [(Income - Expenditure) ÷ Income] × 100
 
 ## Concept 18: Pie Chart DI — Single & Dual Pie Charts (Degrees ↔ Percentage 3.6° = 1% Tricks)
 
+![Concept 18: Pie Chart DI (Degrees <-> Percentage Conversion)](./images/di_pie_chart_36deg.svg)
+
 ### Theory
 
 • A pie chart divides a whole quantity (100% or 360°) into proportional sectors by percentage or central angle.
@@ -1699,6 +1707,8 @@ Total Difference   = (Difference of Averages) × Number of Items
 ---
 
 ## Concept 20: Histogram & Frequency Distribution DI (Class Intervals, Mean, Median, Mode & Range)
+
+![Concept 20: Histogram & Grouped Data (Mean, Median, Mode)](./images/di_histogram_stats.svg)
 
 ### Theory
 

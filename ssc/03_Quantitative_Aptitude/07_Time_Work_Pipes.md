@@ -32,6 +32,8 @@
 
 ## Concept 1: LCM Efficiency Method Fundamentals (2 and 3 Workers)
 
+![Concept 1, 5 & 6: LCM Total-Work Method & Add-Back Trick](./images/twp_lcm_efficiency.svg)
+
 ### Theory
 
 • Instead of working with slow fractions like 1/12 + 1/18, assume Total Work equals the LCM of the given days.
@@ -1500,6 +1502,8 @@ Clock-Time Staggered Pipes Method:
 ---
 
 ## Concept 17: Alternate Opening of Filling & Emptying Pipes (Last-Fill Trap — Don't Over-Count!)
+
+![Concept 14 & 17: Pipes & Cisterns Alternate Cycle Trap](./images/twp_pipes_tank_alternate.svg)
 
 ### Theory
 

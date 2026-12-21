@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 11: Coordinate Geometry &amp; Linear Equations</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Intercepts, Slope m, Triangle Area with Axes &amp; Pair-of-Lines Consistency</text>
+  <line x1="50" y1="226" x2="330" y2="226" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-white)"/>
+  <line x1="110" y1="292" x2="110" y2="84" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-white)"/>
+  <text x="334" y="220" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">X</text>
+  <text x="122" y="92" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Y</text>
+  <polygon points="110,226 270,226 110,122" fill="#58a6ff" fill-opacity="0.18"/>
+  <line x1="80" y1="102" x2="300" y2="246" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="270" cy="226" r="4.5" fill="#10b981" stroke="#10b981" stroke-width="2.2"/>
+  <circle cx="110" cy="122" r="4.5" fill="#10b981" stroke="#10b981" stroke-width="2.2"/>
+  <text x="270" y="246" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">(a, 0)</text>
+  <text x="80" y="124" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">(0, b)</text>
+  <text x="176" y="198" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Area = ½|a·b|</text>
+  <text x="196" y="272" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">x/a + y/b = 1  |  Slope m = −(coeff x)/(coeff y)</text>
+  <rect x="366" y="78" width="326" height="228" rx="9" fill="#161b22" stroke="#a371f7" stroke-width="2"/>
+  <text x="529" y="104" fill="#a371f7" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Two Lines: a₁x + b₁y = c₁ &amp; a₂x + b₂y = c₂</text>
+  <line x1="384" y1="118" x2="674" y2="118" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="529" y="144" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Unique (Intersecting):  a₁/a₂ ≠ b₁/b₂</text>
+  <text x="529" y="170" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">No Solution (Parallel):  a₁/a₂ = b₁/b₂ ≠ c₁/c₂</text>
+  <text x="529" y="196" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Infinite (Coincident):   a₁/a₂ = b₁/b₂ = c₁/c₂</text>
+  <line x1="384" y1="214" x2="674" y2="214" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="529" y="238" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Distance: √[(x₂−x₁)² + (y₂−y₁)²]</text>
+  <text x="529" y="260" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Perpendicular Slopes: m₁ × m₂ = −1</text>
+  <text x="529" y="282" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Reflection: (x, y) over x-axis→(x, −y), y=x→(y, x)</text>
+  <rect x="24" y="326" width="672" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="351" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Area Enclosed by ax + by = c &amp; Axes = c² / (2|ab|)   |   Centroid G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</text>
+</svg>
