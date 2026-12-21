@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 10: Incentre (I), Inradius (r) &amp; Bisector-Altitude Angle</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Internal angle bisectors meet at I; Inscribed circle touches all 3 sides</text>
+  <polygon points="195,86 75,272 335,272" stroke="#58a6ff" stroke-width="2.8" stroke-linejoin="round" fill="#58a6ff" fill-opacity="0.12"/>
+  <circle cx="198" cy="213" r="59" stroke="#10b981" stroke-width="2.4" fill="#10b981" fill-opacity="0.10"/>
+  <circle cx="198" cy="213" r="5" fill="#f59e0b"/>
+  <text x="212" y="207" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">I</text>
+  <line x1="198" y1="213" x2="198" y2="272" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-dasharray="4,3"/>
+  <text x="208" y="248" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">r</text>
+  <line x1="75" y1="272" x2="198" y2="213" stroke="#f43f5e" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,3"/>
+  <line x1="335" y1="272" x2="198" y2="213" stroke="#f43f5e" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,3"/>
+  <text x="195" y="75" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">A</text>
+  <text x="60" y="278" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">B</text>
+  <text x="350" y="278" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">C</text>
+  <text x="205" y="294" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">r = Area / s  (s = semi-perimeter)</text>
+  <rect x="380" y="92" width="310" height="196" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="398" y="124" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">SSC Instant Centre Angles:</text>
+  <text x="398" y="154" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Incentre:  ∠BIC = 90° + ∠A / 2</text>
+  <text x="398" y="182" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Excentre:  ∠BEC = 90° − ∠A / 2</text>
+  <text x="398" y="214" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Angle between Angle Bisector</text>
+  <text x="410" y="236" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">and Altitude from A = |∠B − ∠C| / 2</text>
+  <text x="398" y="268" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Inradius r = Δ / s</text>
+  <rect x="24" y="322" width="672" height="42" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="348" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Right Δ (a, b, c):  r = (a + b − c) / 2   |   Equilateral: r = a / (2√3)</text>
+</svg>

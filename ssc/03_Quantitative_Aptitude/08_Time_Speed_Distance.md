@@ -316,6 +316,8 @@ Unequal Distances (D₁, D₂, D₃ at S₁, S₂, S₃):
 
 ## Concept 4: Early and Late Arrival Formula (D = (S1*S2/|S1-S2|) * Delta_t)
 
+![Concept 4: Early & Late Arrival Formula](./images/tsd_early_late.svg)
+
 ### Theory
 
 • Use this concept when the same distance D is travelled at two different speeds S₁ and S₂, producing two arrival times.
@@ -587,6 +589,8 @@ Total Distance Covered in T Hours:
 
 ## Concept 7: Relative Speed (Same & Opposite Directions) & Starting at Different Times
 
+![Concept 7: Opposite & Same Direction Relative Speed](./images/tsd_relative_meet.svg)
+
 ### Theory
 
 • Relative speed is the combined speed at which the gap between two moving objects changes.
@@ -777,6 +781,8 @@ Dog–Hare Leaps Problem:
 ---
 
 ## Concept 9: Two Travellers Meeting & Continuing (S1/S2 = sqrt(t2/t1) Formula)
+
+![Concept 9: Two Travellers Meeting & Continuing](./images/tsd_meet_continue.svg)
 
 ### Theory
 
@@ -1055,6 +1061,8 @@ Journey Broken Into 2 Modes (Total Distance D, Total Time T, Speeds S₁, S₂):
 ---
 
 ## Concept 12: Trains — Crossing Pole/Tree/Standing Man vs Bridge/Platform/Tunnel
+
+![Concept 12 & 14: Train Crossing Pole vs Platform](./images/tsd_train_platform.svg)
 
 ### Theory
 
@@ -1419,6 +1427,8 @@ Two-Scenario Fault Method (fault at D₁ gives delay T₁; fault Δd further giv
 
 ## Concept 16: Boats & Streams — Basics (Still Water Speed u, Stream Speed v, Downstream/Upstream)
 
+![Concept 16 & 17: Boats & Streams — Upstream vs Downstream](./images/tsd_boats_streams.svg)
+
 ### Theory
 
 • Still water speed (u) is the boat's own speed when the water is not moving.
@@ -1690,6 +1700,8 @@ Two-Trip Equations (set x = 1 ÷ U_s, y = 1 ÷ D_s):
 
 ## Concept 19: Linear Races — Head Start in Distance vs Time, Beating by Distance & Time
 
+![Concept 19: Linear Races — Beats by Distance or Time](./images/tsd_linear_race.svg)
+
 ### Theory
 
 • In a race of length L, "A beats B by d metres" means when A reaches L, B is at (L - d) metres.
@@ -1867,6 +1879,8 @@ For Time Beats    :  If A beats B by t₁ s and B beats C by t₂ s ⇒ A beats 
 ---
 
 ## Concept 21: Circular Track Races — First Meeting Anywhere vs Meeting at Starting Point
+
+![Concept 21 & 22: Circular Track Meetings & Distinct Points](./images/tsd_circular_track.svg)
 
 ### Theory
 

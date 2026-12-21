@@ -34,6 +34,8 @@
 
 ## Concept 1: Six Trigonometric Ratios (SOH-CAH-TOA) & Solving with Pythagorean Triplets
 
+![Concept 1: Trigonometric Ratios & Pythagorean Triplet Method](./images/trig_sohcahtoa.svg)
+
 ### Theory
 
 - Trigonometry relates the angles and side lengths of a right-angled triangle.
@@ -213,6 +215,8 @@ cot θ   Not Def   √3         1        1/√3       0
 ---
 
 ## Concept 3: Quadrants (ASTC Rule), Negative Angles & Allied Angles (90±θ, 180±θ, 270±θ, 360±θ)
+
+![Concept 3: Four Quadrants (ASTC Rule) & Allied Angles](./images/trig_astc_quadrants.svg)
 
 ### Theory
 
@@ -1586,6 +1590,8 @@ Standard Elimination Patterns:
 
 ## Concept 18: Heights & Distances Fundamentals: Angles of Elevation/Depression & 30-60-90, 45-45-90 Ratio Triangles
 
+![Concept 18: Heights & Distances Ratio Triangles (30-60-90 & 45-45-90)](./images/trig_special_ratios.svg)
+
 ### Theory
 
 - Angle of elevation is the upward angle from the horizontal line of sight to an object above the observer.
@@ -1678,6 +1684,8 @@ Angle of depression from top to object = Angle of elevation from object to top.
 ---
 
 ## Concept 19: Two Angles from Same Side (30°→60°, 30°→45°, 45°→60°) Instant Distance/Height Formulas
+
+![Concept 19: Two Angles of Elevation (30 to 60 & 30 to 45 Shortcuts)](./images/trig_two_angles.svg)
 
 ### Theory
 
@@ -1775,6 +1783,8 @@ General Formula (any θ₁ < θ₂ on same side):
 ---
 
 ## Concept 20: Broken Tree, Flagstaff on Tower, Moving Boat/Plane, Shadow Length & Two Opposite-Side Towers
+
+![Concept 20: Broken Tree & Flagstaff on Tower](./images/trig_broken_tree_towers.svg)
 
 ### Theory
 

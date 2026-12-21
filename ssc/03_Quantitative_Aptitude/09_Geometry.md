@@ -38,6 +38,8 @@
 
 ## Concept 1: Lines, Angles, Complementary/Supplementary & Parallel Lines with Transversal (Zig-Zag Rule)
 
+![Concept 1: Parallel Lines, Transversal & Zig-Zag Rule](./images/geo_parallel_zigzag.svg)
+
 ### Theory
 
 • Two angles are complementary if their sum is 90°, and supplementary if their sum is 180°.
@@ -299,6 +301,8 @@ Let c be the longest side (c ≥ a, b):
 
 ## Concept 4: Angle Sum, Exterior Angle & Internal-External Angle Bisector (Angle = A/2)
 
+![Concept 4: Exterior Angle & Internal-External Bisector Theorem](./images/geo_ext_bisector.svg)
+
 ### Theory
 
 • The sum of all three interior angles in any triangle is always 180°.
@@ -559,6 +563,8 @@ If ΔABC ~ ΔPQR:
 
 ## Concept 7: Basic Proportionality Theorem (Thales) & Midpoint Theorem + Trapezium Diagonals
 
+![Concept 6 & 7: Basic Proportionality (Thales) & Similarity](./images/geo_similarity_thales.svg)
+
 ### Theory
 
 • Thales Theorem (BPT) states that a line parallel to one side of a triangle divides the other two sides in the same ratio.
@@ -649,6 +655,8 @@ Trapezium ABCD (AB ∥ CD, diagonals AC, BD meet at O):
 
 ## Concept 8: Internal & External Angle Bisector Theorems (Ratio of Segments)
 
+![Concept 8: Internal & External Angle Bisector Theorem](./images/geo_angle_bisector.svg)
+
 ### Theory
 
 • The Internal Angle Bisector Theorem states that an angle bisector divides the opposite side in the ratio of the two adjacent sides.
@@ -734,6 +742,8 @@ External Angle Bisector (AE bisects exterior ∠A, E on BC extended):
 ---
 
 ## Concept 9: Centroid, Medians, Area Division (6 Equal Parts) & Apollonius Theorem
+
+![Concept 9: Centroid (G), Medians & Apollonius Theorem](./images/geo_centroid_apollonius.svg)
 
 ### Theory
 
@@ -825,6 +835,8 @@ If two medians are perpendicular (m_b ⊥ m_c): b² + c² = 5a²
 
 ## Concept 10: Incentre (∠BIC = 90° + A/2), Inradius (r = Area/s), Excentre & Angle Between Bisector & Altitude
 
+![Concept 10: Incentre (I), Inradius (r) & Bisector-Altitude Angle](./images/geo_incentre_excentre.svg)
+
 ### Theory
 
 • The Incentre (I) is the meeting point of the three internal angle bisectors and is equidistant from all three sides.
@@ -912,6 +924,8 @@ Angle between altitude AD & bisector AE from vertex A:
 ---
 
 ## Concept 11: Circumcentre (∠BOC = 2A) & Circumradius (R = abc/(4*Area))
+
+![Concept 11 & 12: Circumcentre (O), Orthocentre (H) & Euler Line](./images/geo_circum_ortho.svg)
 
 ### Theory
 
@@ -1178,6 +1192,8 @@ Area (SAS):   Area = (1/2) × b × c × sin A
 
 ## Concept 14: Special Properties of Right-Angled Triangles (r = (a+b-c)/2, R = c/2, Max Square Inside)
 
+![Concept 12 & 14: Right-Angled Triangle Altitude & Radii](./images/geo_right_triangle.svg)
+
 ### Theory
 
 • A right-angled triangle with legs a, b and hypotenuse c has direct formulas for inradius r, circumradius R, and the altitude p to the hypotenuse.
@@ -1266,6 +1282,8 @@ Area of Triangle     = r × (r + c) = r × s
 ---
 
 ## Concept 15: Equilateral & Isosceles Triangle Geometry (R:r = 2:1, Altitudes & Viviani's Theorem)
+
+![Concept 15: Equilateral & Isosceles Triangle Geometry](./images/geo_equilateral_isosceles.svg)
 
 ### Theory
 
@@ -1360,6 +1378,8 @@ Area                 = (b / 4) × √(4a² - b²)
 ---
 
 ## Concept 16: Quadrilaterals — Parallelogram & Rhombus Angle/Diagonal Theorems
+
+![Concept 16 & 18: Rhombus Diagonals & Trapezium Midline](./images/geo_rhombus_trapezium.svg)
 
 ### Theory
 
@@ -1639,6 +1659,8 @@ Total Area : Area(ΔCOD)   = (a + b)² : b²
 
 ## Concept 19: Cyclic Quadrilaterals (Opposite Angles = 180°, Exterior = Interior Opposite, Ptolemy's Theorem)
 
+![Concept 19: Cyclic Quadrilateral & Ptolemy's Theorem](./images/geo_cyclic_quad.svg)
+
 ### Theory
 
 • A quadrilateral is cyclic when all four of its vertices lie on the circumference of a single circle.
@@ -1730,6 +1752,8 @@ Special Cyclic Shapes  : Cyclic Parallelogram = Rectangle
 ---
 
 ## Concept 20: Circles — Chord Properties, Perpendicular from Centre & Two Parallel Chords Distance
+
+![Concept 20, 21 & 22: Circle Chords, Central Angle & Power of a Point](./images/geo_circle_angles_chords.svg)
 
 ### Theory
 
@@ -2002,6 +2026,8 @@ AB² + CD² + 4 × OP²   = 8r²
 
 ## Concept 23: Tangent & Secant Theorems (PT² = PA×PB, Alternate Segment Theorem, Circumscribed Quad AB+CD=BC+DA)
 
+![Concept 23: Tangent-Secant Theorem & Alternate Segment Theorem](./images/geo_tangent_secant_alt.svg)
+
 ### Theory
 
 • A tangent touches a circle at one point and is always perpendicular to the radius drawn to that point of contact.
@@ -2095,6 +2121,8 @@ Area                   = r × s   (r = inradius, s = semiperimeter)
 ---
 
 ## Concept 24: Two Circles — Direct Common Tangent (DCT), Transverse Common Tangent (TCT) & Touching Circles (2√(Rr))
+
+![Concept 24: Direct & Transverse Common Tangents (DCT & TCT)](./images/geo_two_circles_tangents.svg)
 
 ### Theory
 

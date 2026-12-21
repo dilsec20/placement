@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 6 &amp; 7: Basic Proportionality (Thales) &amp; Similarity</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Example: DE ∥ BC in ΔABC with AD = 4 cm, DB = 6 cm</text>
+  <polygon points="210,82 90,270 330,270" stroke="#58a6ff" stroke-width="2.8" stroke-linejoin="round" fill="#58a6ff" fill-opacity="0.12"/>
+  <line x1="162" y1="157" x2="258" y2="157" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="210" cy="82" r="4" fill="#e6edf3"/>
+  <text x="210" y="72" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">A</text>
+  <circle cx="90" cy="270" r="4" fill="#e6edf3"/>
+  <text x="74" y="275" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">B</text>
+  <circle cx="330" cy="270" r="4" fill="#e6edf3"/>
+  <text x="345" y="275" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">C</text>
+  <circle cx="162" cy="157" r="4" fill="#f59e0b"/>
+  <text x="146" y="155" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">D</text>
+  <circle cx="258" cy="157" r="4" fill="#f59e0b"/>
+  <text x="274" y="155" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">E</text>
+  <text x="168" y="122" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">4</text>
+  <text x="112" y="222" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">6</text>
+  <text x="210" y="148" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">DE ∥ BC</text>
+  <text x="210" y="290" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">AB = 4 + 6 = 10</text>
+  <rect x="380" y="92" width="310" height="190" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="400" y="122" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">1. Thales (BPT):</text>
+  <text x="412" y="144" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">AD / DB = AE / EC</text>
+  <text x="400" y="178" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">2. Similar ΔADE ~ ΔABC:</text>
+  <text x="412" y="200" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">DE / BC = AD / AB = 4 / 10 = 2 / 5</text>
+  <text x="400" y="234" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">3. Area Ratio (Square of Side Ratio):</text>
+  <text x="412" y="256" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">Area(ΔADE) : Area(ΔABC) = 4 : 25</text>
+  <text x="412" y="274" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">Area(Trap DECB) = 25 − 4 = 21 parts</text>
+  <rect x="24" y="322" width="672" height="42" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="348" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Similar Triangles: Perimeter Ratio = Side Ratio (k)  |  Area Ratio = k²</text>
+</svg>

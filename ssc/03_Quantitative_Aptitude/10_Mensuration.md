@@ -213,6 +213,8 @@ Successive % Change      : Area change % = x + y + (xy / 100)
 
 ## Concept 3: Pathways Inside, Outside & Crossroads in a Rectangular Park
 
+![Concept 3: Pathways Outside, Inside & Crossroads in a Rectangle](./images/mens_pathways.svg)
+
 ### Theory
 
 • Path problems involve adding or subtracting a uniform border of width w around or inside a rectangle.
@@ -556,6 +558,8 @@ Key 7-Series (r = 7)     : C = 44  |  Area = 154  |  Semicircle P = 36  |  Quadr
 
 ## Concept 7: Arc Length, Sector Area, Segment Area & Clock-Hand Swept Area
 
+![Concept 7 & 8: Sector Area, Segment & Grazing Rope](./images/mens_sector_segment_grazing.svg)
+
 ### Theory
 
 • An arc is a fraction (θ / 360°) of the full circumference, and a sector is the same fraction of the full circle's area.
@@ -897,6 +901,8 @@ Key Identity             : 3³ + 4³ + 5³ = 6³
 
 ## Concept 11: 3D Cuboid — TSA, LSA, Volume, Longest Rod (Body Diagonal) & Given 3 Adjacent Face Areas
 
+![Concept 10 & 11: Cuboid Diagonal & Three Adjacent Face Areas](./images/mens_cuboid_faces.svg)
+
 ### Theory
 
 • A cuboid has 3 pairs of identical rectangular faces with dimensions l, b, and h.
@@ -982,6 +988,8 @@ Key Pattern              : Area of 4 walls + ceiling = 2(l + b)h + lb
 ---
 
 ## Concept 12: Right Circular Cylinder — CSA, TSA, Volume & Rolling a Rectangular Sheet (Length vs Breadth)
+
+![Concept 12 & 13: Right Circular Cylinder & Unrolled Rectangular Sheet](./images/mens_cylinder_sheet.svg)
 
 ### Theory
 
@@ -1181,6 +1189,8 @@ Pipe / Canal Water Flow:
 
 ## Concept 14: Right Circular Cone — Slant Height, CSA, TSA, Volume & Sector Folded Into Cone
 
+![Concept 14: Right Circular Cone & Sector Folded Into a Cone](./images/mens_cone_sector.svg)
+
 ### Theory
 
 - A right circular cone tapers smoothly from a circular base of radius r to a single vertex at vertical height h.
@@ -1272,6 +1282,8 @@ Sector Folded Into a Cone (Sector Radius = R, Angle = θ°):
 ---
 
 ## Concept 15: Frustum of a Cone (Bucket) — Volume, CSA, TSA & Cone Cut Parallel to Base (1:7:19 Ratios!)
+
+![Concept 15: Frustum (Bucket) & Cone Cut Parallel to Base (1:7:19)](./images/mens_frustum_ratios.svg)
 
 ### Theory
 
@@ -1469,6 +1481,8 @@ Hollow Hemispherical Bowl (Outer radius = R, Inner radius = r):
 
 ## Concept 17: Combined Solids & Equal-Base-Height Ratios (Cylinder : Hemisphere : Cone = 3 : 2 : 1)
 
+![Concept 17: Same Base (r) & Same Height (h = r) Volume Ratio = 3:2:1](./images/mens_321_comparison.svg)
+
 ### Theory
 
 - When solids share the same base radius r and height h = r, their volumes always stand in the exact ratio 3 : 2 : 1 (Cylinder : Hemisphere : Cone).
@@ -1562,6 +1576,8 @@ Combined Solids (Factor πr out first):
 ---
 
 ## Concept 18: Right Prism (Triangular, Square, Rectangular, Hexagonal Base) — LSA, TSA & Volume
+
+![Concept 18 & 19: Right Prism vs Right Pyramid](./images/mens_prism_pyramid.svg)
 
 ### Theory
 
@@ -1844,6 +1860,8 @@ Famous SSC Cube Triplets:
 ---
 
 ## Concept 21: Well Dug & Earth Spread Around / Rise in Water Level When Solids Submerged
+
+![Concept 21: Well Dug & Embankment / Rise in Water Level](./images/mens_well_submerge.svg)
 
 ### Theory
 

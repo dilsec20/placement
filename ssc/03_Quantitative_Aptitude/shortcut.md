@@ -350,6 +350,12 @@ Meeting & Continuing (times t₁, t₂ after crossing):
 - Step 1: Speed ratio = 4 : 3 → Time ratio = 3 : 4.
 - Step 2: Difference 1 unit = 15 min → Usual time = 3 × 15 = **45 min**
 
+### Visual Quick-Reference Diagrams
+
+![Early & Late Arrival Formula](./images/tsd_early_late.svg)
+
+![Boats & Streams — Upstream vs Downstream](./images/tsd_boats_streams.svg)
+
 ---
 
 ## 9. Geometry
@@ -382,6 +388,14 @@ Regular n-sided Polygon:
   Exterior angle = 360° / n  |  Interior sum = (n − 2) × 180°  |  Diagonals = n(n − 3)/2
 ```
 
+### Visual Quick-Reference Diagrams
+
+![Right-Angled Triangle Altitude & Radii](./images/geo_right_triangle.svg)
+
+![Equilateral & Isosceles Triangle Geometry](./images/geo_equilateral_isosceles.svg)
+
+![Direct & Transverse Common Tangents (DCT & TCT)](./images/geo_two_circles_tangents.svg)
+
 ---
 
 ## 10. Mensuration (2D & 3D)
@@ -405,6 +419,12 @@ Path inside/outside rectangle (l × b, width w):
 
 **Example:** How many spherical balls of radius 1 cm can be made from a sphere of radius 8 cm?
 - Ratio of radii = 8 : 1 → Number of balls = 8³ = **512**
+
+### Visual Quick-Reference Diagrams
+
+![Cuboid Diagonal & Three Adjacent Face Areas](./images/mens_cuboid_faces.svg)
+
+![Cylinder : Hemisphere : Cone = 3 : 2 : 1 Volume Ratio](./images/mens_321_comparison.svg)
 
 ---
 
@@ -439,6 +459,12 @@ Heights & Distances:
 - Step 1: sec θ − tan θ = 1/5.
 - Step 2: Add both: 2 sec θ = 5 + 1/5 = 26/5 → sec θ = 13/5.
 - Step 3: Using triplet (5, 12, 13): sin θ = **12/13**
+
+### Visual Quick-Reference Diagrams
+
+![Heights & Distances Ratio Triangles (30-60-90 & 45-45-90)](./images/trig_special_ratios.svg)
+
+![Two Angles of Elevation (30 to 60 & 30 to 45)](./images/trig_two_angles.svg)
 
 ---
 

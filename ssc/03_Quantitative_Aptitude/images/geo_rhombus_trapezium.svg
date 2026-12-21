@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 16 &amp; 18: Rhombus Diagonals &amp; Trapezium Midline</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Rhombus diagonals bisect at 90° (16 cm &amp; 30 cm → triplet 8,15,17) | Trapezium midline</text>
+  <polygon points="175,92 285,182 175,272 65,182" stroke="#58a6ff" stroke-width="2.8" stroke-linejoin="round" fill="#58a6ff" fill-opacity="0.12"/>
+  <line x1="65" y1="182" x2="285" y2="182" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <line x1="175" y1="92" x2="175" y2="272" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <polyline points="187.0,182.0 187.0,170.0 175.0,170.0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <text x="130" y="174" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">d₁/2 = 8</text>
+  <text x="208" y="222" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">d₂/2 = 15</text>
+  <text x="245" y="128" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">a = 17</text>
+  <text x="175" y="298" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">4a² = d₁² + d₂²  |  Area = ½ d₁ d₂</text>
+  <polygon points="445,110 595,110 655,260 385,260" stroke="#10b981" stroke-width="2.8" stroke-linejoin="round" fill="#10b981" fill-opacity="0.12"/>
+  <line x1="415" y1="185" x2="625" y2="185" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <circle cx="415" cy="185" r="4" fill="#f59e0b"/>
+  <circle cx="625" cy="185" r="4" fill="#f59e0b"/>
+  <text x="520" y="98" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">a = 12 cm</text>
+  <text x="520" y="175" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Midline M = (a + b)/2 = 15</text>
+  <text x="520" y="282" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">b = 18 cm</text>
+  <rect x="24" y="322" width="672" height="42" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="348" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Trapezium Diagonals Midpoint Segment = |b − a| / 2   |   Area = ½(a + b) × h</text>
+</svg>

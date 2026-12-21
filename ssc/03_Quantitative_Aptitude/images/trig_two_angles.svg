@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 19: Two Angles of Elevation (30° → 60° &amp; 30° → 45° Shortcuts)</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Walking distance d toward tower shifts angle from 30° to 60°</text>
+  <polygon points="135,92 135,262 455,262" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round" fill="#58a6ff" fill-opacity="0.12"/>
+  <line x1="135" y1="92" x2="242" y2="262" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/>
+  <polyline points="135.0,250.0 147.0,250.0 147.0,262.0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M 425.0 246.0 A 34 34 0 0 0 421.0 262.0" fill="none" stroke="#58a6ff" stroke-width="2.2"/>
+  <text x="404" y="252" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">30°</text>
+  <path d="M 228.2 240.0 A 26 26 0 0 0 216.0 262.0" fill="none" stroke="#f59e0b" stroke-width="2.2"/>
+  <text x="204" y="248" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">60°</text>
+  <text x="116" y="182" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="end">h = √3</text>
+  <text x="188" y="282" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">x = 1</text>
+  <text x="348" y="282" fill="#f43f5e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">d = 2</text>
+  <rect x="475" y="92" width="215" height="196" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="490" y="122" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Instant Formulas:</text>
+  <text x="490" y="152" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">30° → 60°:</text>
+  <text x="490" y="174" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">h = (d√3) / 2</text>
+  <text x="490" y="194" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">remaining x = d / 2</text>
+  <text x="490" y="226" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">30° → 45°:</text>
+  <text x="490" y="248" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">h = d(√3 + 1) / 2</text>
+  <text x="490" y="274" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">45° → 60°: d√3/(√3−1)</text>
+  <rect x="24" y="322" width="672" height="42" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="348" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">30° → 60° Trick: Total base : Near base : Walked d = 3 : 1 : 2   |   h = (d√3) / 2</text>
+</svg>

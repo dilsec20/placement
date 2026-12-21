@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="716" height="376" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="18" y="14" width="684" height="46" rx="8" fill="#161b22"/>
+  <text x="32" y="36" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="17" font-weight="700">Concept 14: Right Circular Cone &amp; Sector Folded Into a Cone</text>
+  <text x="32" y="53" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Example: Base radius r = 7 cm, Height h = 24 cm ⇒ Slant height l = 25 cm</text>
+  <polygon points="175,92 98,255 252,255" fill="#58a6ff" fill-opacity="0.18" stroke="none"/>
+  <line x1="175" y1="92" x2="98" y2="255" stroke="#58a6ff" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="175" y1="92" x2="252" y2="255" stroke="#58a6ff" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="175" cy="255" rx="77" ry="20" fill="#58a6ff" fill-opacity="0.22" stroke="#58a6ff" stroke-width="2.5"/>
+  <line x1="175" y1="92" x2="175" y2="255" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <line x1="175" y1="255" x2="252" y2="255" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  <polyline points="175.0,244.0 186.0,244.0 186.0,255.0" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <text x="162" y="182" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">h=24</text>
+  <text x="214" y="248" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">r=7</text>
+  <text x="232" y="175" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">l=25</text>
+  <text x="175" y="298" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">l² = r² + h²  (7, 24, 25 Triplet!)</text>
+  <rect x="345" y="92" width="345" height="196" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="365" y="122" fill="#58a6ff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Cone Formulas:</text>
+  <text x="375" y="146" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• CSA = πrl    |    TSA = πr(l + r)</text>
+  <text x="375" y="168" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Volume = ⅓ πr²h</text>
+  <text x="365" y="204" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start">Sector (Radius R, Angle θ) → Cone:</text>
+  <text x="375" y="228" fill="#10b981" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• Slant height l = R (Sector radius!)</text>
+  <text x="375" y="250" fill="#e6edf3" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start">• 2πr = 2πR(θ/360)  ⇒  r = R × (θ/360)</text>
+  <text x="375" y="272" fill="#8b949e" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">• Cone CSA = Area of Sector</text>
+  <rect x="24" y="322" width="672" height="42" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="360" y="348" fill="#f59e0b" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">When Sector is rolled into Cone:  Slant Height l = R  &amp;  Base Radius r = R(θ / 360°)</text>
+</svg>
